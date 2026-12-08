@@ -1,0 +1,475 @@
+<?xml version="1.0"?>
+<sdf version="1.10">
+  <world name="default">
+    <scene>
+      <shadows>false</shadows>
+      <ambient>0.4 0.4 0.4 1</ambient>
+      <background>0.7 0.7 0.7 1</background>
+    </scene>
+    <physics type="ode">
+      <real_time_update_rate>1000</real_time_update_rate>
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1</real_time_factor>
+    </physics>
+    <plugin name="gz::sim::systems::Physics" filename="gz-sim-physics-system"/>
+    <plugin name="gz::sim::systems::UserCommands" filename="gz-sim-user-commands-system"/>
+    <plugin name="gz::sim::systems::SceneBroadcaster" filename="gz-sim-scene-broadcaster-system"/>
+    <plugin name="gz::sim::systems::Sensors" filename="gz-sim-sensors-system">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+    <plugin name="gz::sim::systems::Imu" filename="gz-sim-imu-system"/>
+    <plugin name="gz::sim::systems::Contact" filename="gz-sim-contact-system"/>
+    <gravity>0 0 -9.8</gravity>
+    <light type="directional" name="sun">
+      <cast_shadows>false</cast_shadows>
+      <pose>0 0 10 0 0 0</pose>
+      <diffuse>0.9 0.9 0.9 1</diffuse>
+      <direction>-0.3 0.2 -1</direction>
+    </light>
+    <model name="ground_plane">
+      <static>true</static>
+      <link name="link">
+        <collision name="collision">
+          <geometry><plane><normal>0 0 1</normal><size>60 60</size></plane></geometry>
+          <surface><friction><ode><mu>1.0</mu><mu2>1.0</mu2></ode></friction></surface>
+        </collision>
+        <visual name="visual">
+          <geometry><plane><normal>0 0 1</normal><size>60 60</size></plane></geometry>
+          <material><ambient>0.6 0.55 0.45 1</ambient><diffuse>0.6 0.55 0.45 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name="wall_n">
+      <static>true</static>
+      <pose>0.0 -4.95 0.3 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>38.2 0.1 0.6</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>38.2 0.1 0.6</size></box></geometry>
+          <material><ambient>0.9 0.9 0.9 1</ambient><diffuse>0.9 0.9 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="wall_s">
+      <static>true</static>
+      <pose>0.0 -19.05 0.3 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>38.2 0.1 0.6</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>38.2 0.1 0.6</size></box></geometry>
+          <material><ambient>0.9 0.9 0.9 1</ambient><diffuse>0.9 0.9 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="wall_e">
+      <static>true</static>
+      <pose>19.05 -12.0 0.3 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.1 14.0 0.6</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.1 14.0 0.6</size></box></geometry>
+          <material><ambient>0.9 0.9 0.9 1</ambient><diffuse>0.9 0.9 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="wall_w">
+      <static>true</static>
+      <pose>-19.05 -12.0 0.3 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.1 14.0 0.6</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.1 14.0 0.6</size></box></geometry>
+          <material><ambient>0.9 0.9 0.9 1</ambient><diffuse>0.9 0.9 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_ramp_45_0_up">
+      <static>true</static>
+      <pose>-14.755128 -15.000000 -0.007365 0 -0.278300 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.016380 1.600000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.016380 1.600000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_ramp_45_0_top">
+      <static>true</static>
+      <pose>-14.450000 -15.000000 0.002250 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.600000 1.600000 0.004500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.600000 1.600000 0.004500</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_ramp_45_0_down">
+      <static>true</static>
+      <pose>-14.144872 -15.000000 -0.007365 0 0.278300 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.016380 1.600000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.016380 1.600000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_edge_45_0_up">
+      <static>true</static>
+      <pose>-8.689509 -14.998338 -0.007365 0 -0.278300 0.157080</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.016380 2.400000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.016380 2.400000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_edge_45_0_top">
+      <static>true</static>
+      <pose>-8.239984 -14.927141 0.002250 0 0.000000 0.157080</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.900000 2.400000 0.004500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.900000 2.400000 0.004500</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_edge_45_0_down">
+      <static>true</static>
+      <pose>-7.790460 -14.855943 -0.007365 0 0.278300 0.157080</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.016380 2.400000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.016380 2.400000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_thresh_45_0">
+      <static>true</static>
+      <pose>-3.0 -14.2 0.25 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.12 0.8 0.5</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.12 0.8 0.5</size></box></geometry>
+          <material><ambient>0.9 0.9 0.9 1</ambient><diffuse>0.9 0.9 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_thresh_45_1">
+      <static>true</static>
+      <pose>-3.0 -15.8 0.25 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.12 0.8 0.5</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.12 0.8 0.5</size></box></geometry>
+          <material><ambient>0.9 0.9 0.9 1</ambient><diffuse>0.9 0.9 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_thresh_45_2_up">
+      <static>true</static>
+      <pose>-3.040128 -15.000000 -0.007365 0 -0.278300 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.016380 0.800000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.016380 0.800000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_thresh_45_2_top">
+      <static>true</static>
+      <pose>-3.000000 -15.000000 0.002250 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.070000 0.800000 0.004500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.070000 0.800000 0.004500</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_thresh_45_2_down">
+      <static>true</static>
+      <pose>-2.959872 -15.000000 -0.007365 0 0.278300 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.016380 0.800000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.016380 0.800000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_ramp_65_0_up">
+      <static>true</static>
+      <pose>3.237544 -15.000000 -0.006512 0 -0.218669 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.029964 1.600000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.029964 1.600000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_ramp_65_0_top">
+      <static>true</static>
+      <pose>3.550000 -15.000000 0.003250 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.600000 1.600000 0.006500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.600000 1.600000 0.006500</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_ramp_65_0_down">
+      <static>true</static>
+      <pose>3.862456 -15.000000 -0.006512 0 0.218669 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.029964 1.600000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.029964 1.600000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_edge_65_0_up">
+      <static>true</static>
+      <pose>9.316588 -14.997373 -0.006512 0 -0.218669 0.157080</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.029964 2.400000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.029964 2.400000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_edge_65_0_top">
+      <static>true</static>
+      <pose>9.773350 -14.925029 0.003250 0 0.000000 0.157080</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.900000 2.400000 0.006500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.900000 2.400000 0.006500</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_edge_65_0_down">
+      <static>true</static>
+      <pose>10.230112 -14.852685 -0.006512 0 0.218669 0.157080</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.029964 2.400000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.029964 2.400000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_thresh_65_0">
+      <static>true</static>
+      <pose>15.0 -14.2 0.25 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.12 0.8 0.5</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.12 0.8 0.5</size></box></geometry>
+          <material><ambient>0.9 0.9 0.9 1</ambient><diffuse>0.9 0.9 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_thresh_65_1">
+      <static>true</static>
+      <pose>15.0 -15.8 0.25 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.12 0.8 0.5</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.12 0.8 0.5</size></box></geometry>
+          <material><ambient>0.9 0.9 0.9 1</ambient><diffuse>0.9 0.9 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_thresh_65_2_up">
+      <static>true</static>
+      <pose>14.952544 -15.000000 -0.006512 0 -0.218669 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.029964 0.800000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.029964 0.800000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_thresh_65_2_top">
+      <static>true</static>
+      <pose>15.000000 -15.000000 0.003250 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.070000 0.800000 0.006500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.070000 0.800000 0.006500</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_thresh_65_2_down">
+      <static>true</static>
+      <pose>15.047456 -15.000000 -0.006512 0 0.218669 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.029964 0.800000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.029964 0.800000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_ramp_85_0_up">
+      <static>true</static>
+      <pose>-14.771586 -9.000000 -0.005589 0 -0.179853 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.047516 1.600000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.047516 1.600000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_ramp_85_0_top">
+      <static>true</static>
+      <pose>-14.450000 -9.000000 0.004250 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.600000 1.600000 0.008500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.600000 1.600000 0.008500</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_ramp_85_0_down">
+      <static>true</static>
+      <pose>-14.128414 -9.000000 -0.005589 0 0.179853 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.047516 1.600000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.047516 1.600000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_edge_85_0_up">
+      <static>true</static>
+      <pose>-8.675146 -8.996064 -0.005589 0 -0.179853 0.157080</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.047516 2.400000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.047516 2.400000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_edge_85_0_top">
+      <static>true</static>
+      <pose>-8.209366 -8.922291 0.004250 0 0.000000 0.157080</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.900000 2.400000 0.008500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.900000 2.400000 0.008500</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_edge_85_0_down">
+      <static>true</static>
+      <pose>-7.743586 -8.848519 -0.005589 0 0.179853 0.157080</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.047516 2.400000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.047516 2.400000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_thresh_85_0">
+      <static>true</static>
+      <pose>-3.0 -8.2 0.25 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.12 0.8 0.5</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.12 0.8 0.5</size></box></geometry>
+          <material><ambient>0.9 0.9 0.9 1</ambient><diffuse>0.9 0.9 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_thresh_85_1">
+      <static>true</static>
+      <pose>-3.0 -9.8 0.25 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.12 0.8 0.5</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.12 0.8 0.5</size></box></geometry>
+          <material><ambient>0.9 0.9 0.9 1</ambient><diffuse>0.9 0.9 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_thresh_85_2_up">
+      <static>true</static>
+      <pose>-3.056586 -9.000000 -0.005589 0 -0.179853 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.047516 0.800000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.047516 0.800000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_thresh_85_2_top">
+      <static>true</static>
+      <pose>-3.000000 -9.000000 0.004250 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.070000 0.800000 0.008500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.070000 0.800000 0.008500</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_thresh_85_2_down">
+      <static>true</static>
+      <pose>-2.943414 -9.000000 -0.005589 0 0.179853 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.047516 0.800000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.047516 0.800000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_ramp_95_0_up">
+      <static>true</static>
+      <pose>3.225664 -9.000000 -0.005089 0 -0.179853 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.053107 1.600000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.053107 1.600000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_ramp_95_0_top">
+      <static>true</static>
+      <pose>3.550000 -9.000000 0.004750 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.600000 1.600000 0.009500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.600000 1.600000 0.009500</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_ramp_95_0_down">
+      <static>true</static>
+      <pose>3.874336 -9.000000 -0.005089 0 0.179853 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.053107 1.600000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.053107 1.600000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_edge_95_0_up">
+      <static>true</static>
+      <pose>9.327570 -8.995633 -0.005089 0 -0.179853 0.157080</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.053107 2.400000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.053107 2.400000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_edge_95_0_top">
+      <static>true</static>
+      <pose>9.796066 -8.921431 0.004750 0 0.000000 0.157080</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.900000 2.400000 0.009500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.900000 2.400000 0.009500</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_edge_95_0_down">
+      <static>true</static>
+      <pose>10.264563 -8.847228 -0.005089 0 0.179853 0.157080</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.053107 2.400000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.053107 2.400000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_thresh_95_0">
+      <static>true</static>
+      <pose>15.0 -8.2 0.25 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.12 0.8 0.5</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.12 0.8 0.5</size></box></geometry>
+          <material><ambient>0.9 0.9 0.9 1</ambient><diffuse>0.9 0.9 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_thresh_95_1">
+      <static>true</static>
+      <pose>15.0 -9.8 0.25 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.12 0.8 0.5</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.12 0.8 0.5</size></box></geometry>
+          <material><ambient>0.9 0.9 0.9 1</ambient><diffuse>0.9 0.9 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_thresh_95_2_up">
+      <static>true</static>
+      <pose>14.940664 -9.000000 -0.005089 0 -0.179853 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.053107 0.800000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.053107 0.800000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_thresh_95_2_top">
+      <static>true</static>
+      <pose>15.000000 -9.000000 0.004750 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.070000 0.800000 0.009500</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.070000 0.800000 0.009500</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="c2_thresh_95_2_down">
+      <static>true</static>
+      <pose>15.059336 -9.000000 -0.005089 0 0.179853 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.053107 0.800000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.053107 0.800000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+  </world>
+</sdf>

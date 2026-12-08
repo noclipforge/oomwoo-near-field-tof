@@ -1,0 +1,8 @@
+# Baseline profile "baseline_u3": the older detector core WITHOUT slope adaptation and WITHOUT
+# roughness-adaptive thresholds; sensor health off.  Loaded after near_field.yaml (+ near_field_lowcpu.yaml;
+# launch: profile:=baseline_u3).  Must equal core.PROFILES['baseline_u3'] (tests/test_core_profiles.py).
+near_field_node:
+  ros__parameters:
+    att_adapt: false
+    rough_adapt: false
+    health: false

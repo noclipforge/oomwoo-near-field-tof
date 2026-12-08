@@ -1,0 +1,3 @@
+sensor 0: pc_time_s = board_ts_ms/1000 + -794.8293  (min-delay estimate over 87 frames)
+sensor 1: pc_time_s = board_ts_ms/1000 + -794.8295  (min-delay estimate over 86 frames)
+events: ["commands sent: ['SetMotor LWheelEnable RWheelEnable', 'SetMotor LWheelDist 90 RWheelDist 90 Speed 150', 'SetMotor LWheelDist 90 RWheelDist 90 Speed 150', 'SetMotor LWheelDist 90 RWheelDist 90 Speed 150', 'SetMotor LWheelDist 90 RWheelDist 90 Speed 150', 'SetMotor LWheelDist 79 RWheelDist 79 Speed 150', 'SetMotor LWheelDist 24 RWheelDist 24 Speed 150', 'SetMotor LWheelDist 0 RWheelDist 0 Speed 0', 'SetMotor LWheelDist 0 RWheelDist 0 Speed 0', 'SetMotor LWheelDisable RWheelDisable']"]

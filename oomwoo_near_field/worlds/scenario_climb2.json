@@ -1,0 +1,514 @@
+{
+ "arena": {
+  "x0": -19.0,
+  "x1": 19.0,
+  "y0": -19.0,
+  "y1": -5.0
+ },
+ "cells": [
+  {
+   "name": "c2_ramp_45",
+   "cat": "climb2 bevelled plate 4.5 mm 1:3.5",
+   "group": "climb2",
+   "kind": "climb",
+   "rects": [
+    {
+     "x": -14.45,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 0.6315000000000001,
+     "sy": 1.6,
+     "h": 0.0045,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0,
+    25
+   ],
+   "lats": [
+    0.03
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": -15.0,
+   "cy": -15.0
+  },
+  {
+   "name": "c2_edge_45",
+   "cat": "climb2 yawed bevelled plate edge 4.5 mm 1:3.5",
+   "group": "climb2",
+   "kind": "climb",
+   "rects": [
+    {
+     "x": -8.239984155367814,
+     "y": -14.927140647907512,
+     "yaw": 0.15707963267948966,
+     "sx": 0.9315000000000001,
+     "sy": 2.4,
+     "h": 0.0045,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    10
+   ],
+   "lats": [
+    -0.08,
+    0.06
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": -9.0,
+   "cy": -15.0
+  },
+  {
+   "name": "c2_thresh_45",
+   "cat": "climb2 bevelled threshold 4.5 mm 1:3.5",
+   "group": "climb2",
+   "kind": "climb",
+   "rects": [
+    {
+     "x": -3.0,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 0.1015,
+     "sy": 0.8,
+     "h": 0.0045,
+     "role": "target"
+    },
+    {
+     "x": -3.0,
+     "y": -14.2,
+     "yaw": 0,
+     "sx": 0.12,
+     "sy": 0.8,
+     "h": 0.5,
+     "role": "ignore"
+    },
+    {
+     "x": -3.0,
+     "y": -15.8,
+     "yaw": 0,
+     "sx": 0.12,
+     "sy": 0.8,
+     "h": 0.5,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0
+   ],
+   "lats": [
+    -0.06,
+    0.06
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": -3.0,
+   "cy": -15.0
+  },
+  {
+   "name": "c2_ramp_65",
+   "cat": "climb2 bevelled plate 6.5 mm 1:4.5",
+   "group": "climb2",
+   "kind": "climb",
+   "rects": [
+    {
+     "x": 3.55,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 0.6585,
+     "sy": 1.6,
+     "h": 0.0065,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0,
+    25
+   ],
+   "lats": [
+    0.03
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": 3.0,
+   "cy": -15.0
+  },
+  {
+   "name": "c2_edge_65",
+   "cat": "climb2 yawed bevelled plate edge 6.5 mm 1:4.5",
+   "group": "climb2",
+   "kind": "climb",
+   "rects": [
+    {
+     "x": 9.77334963723022,
+     "y": -14.92502878262947,
+     "yaw": 0.15707963267948966,
+     "sx": 0.9585,
+     "sy": 2.4,
+     "h": 0.0065,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    10
+   ],
+   "lats": [
+    -0.08,
+    0.06
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": 9.0,
+   "cy": -15.0
+  },
+  {
+   "name": "c2_thresh_65",
+   "cat": "climb2 bevelled threshold 6.5 mm 1:4.5",
+   "group": "climb2",
+   "kind": "climb",
+   "rects": [
+    {
+     "x": 15.0,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 0.1285,
+     "sy": 0.8,
+     "h": 0.0065,
+     "role": "target"
+    },
+    {
+     "x": 15.0,
+     "y": -14.2,
+     "yaw": 0,
+     "sx": 0.12,
+     "sy": 0.8,
+     "h": 0.5,
+     "role": "ignore"
+    },
+    {
+     "x": 15.0,
+     "y": -15.8,
+     "yaw": 0,
+     "sx": 0.12,
+     "sy": 0.8,
+     "h": 0.5,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0
+   ],
+   "lats": [
+    -0.06,
+    0.06
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": 15.0,
+   "cy": -15.0
+  },
+  {
+   "name": "c2_ramp_85",
+   "cat": "climb2 bevelled plate 8.5 mm 1:5.5",
+   "group": "climb2",
+   "kind": "climb",
+   "rects": [
+    {
+     "x": -14.45,
+     "y": -9.0,
+     "yaw": 0.0,
+     "sx": 0.6934999999999999,
+     "sy": 1.6,
+     "h": 0.0085,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0,
+    25
+   ],
+   "lats": [
+    0.03
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": -15.0,
+   "cy": -9.0
+  },
+  {
+   "name": "c2_edge_85",
+   "cat": "climb2 yawed bevelled plate edge 8.5 mm 1:5.5",
+   "group": "climb2",
+   "kind": "climb",
+   "rects": [
+    {
+     "x": -8.209365816809365,
+     "y": -8.922291179491266,
+     "yaw": 0.15707963267948966,
+     "sx": 0.9934999999999999,
+     "sy": 2.4,
+     "h": 0.0085,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    10
+   ],
+   "lats": [
+    -0.08,
+    0.06
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": -9.0,
+   "cy": -9.0
+  },
+  {
+   "name": "c2_thresh_85",
+   "cat": "climb2 bevelled threshold 8.5 mm 1:5.5",
+   "group": "climb2",
+   "kind": "climb",
+   "rects": [
+    {
+     "x": -3.0,
+     "y": -9.0,
+     "yaw": 0.0,
+     "sx": 0.1635,
+     "sy": 0.8,
+     "h": 0.0085,
+     "role": "target"
+    },
+    {
+     "x": -3.0,
+     "y": -8.2,
+     "yaw": 0,
+     "sx": 0.12,
+     "sy": 0.8,
+     "h": 0.5,
+     "role": "ignore"
+    },
+    {
+     "x": -3.0,
+     "y": -9.8,
+     "yaw": 0,
+     "sx": 0.12,
+     "sy": 0.8,
+     "h": 0.5,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0
+   ],
+   "lats": [
+    -0.06,
+    0.06
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": -3.0,
+   "cy": -9.0
+  },
+  {
+   "name": "c2_ramp_95",
+   "cat": "climb2 bevelled plate 9.5 mm 1:5.5",
+   "group": "climb2",
+   "kind": "climb",
+   "rects": [
+    {
+     "x": 3.55,
+     "y": -9.0,
+     "yaw": 0.0,
+     "sx": 0.7045,
+     "sy": 1.6,
+     "h": 0.0095,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0,
+    25
+   ],
+   "lats": [
+    0.03
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": 3.0,
+   "cy": -9.0
+  },
+  {
+   "name": "c2_edge_95",
+   "cat": "climb2 yawed bevelled plate edge 9.5 mm 1:5.5",
+   "group": "climb2",
+   "kind": "climb",
+   "rects": [
+    {
+     "x": 9.796066469063907,
+     "y": -8.921430789933543,
+     "yaw": 0.15707963267948966,
+     "sx": 1.0045,
+     "sy": 2.4,
+     "h": 0.0095,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    10
+   ],
+   "lats": [
+    -0.08,
+    0.06
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": 9.0,
+   "cy": -9.0
+  },
+  {
+   "name": "c2_thresh_95",
+   "cat": "climb2 bevelled threshold 9.5 mm 1:5.5",
+   "group": "climb2",
+   "kind": "climb",
+   "rects": [
+    {
+     "x": 15.0,
+     "y": -9.0,
+     "yaw": 0.0,
+     "sx": 0.1745,
+     "sy": 0.8,
+     "h": 0.0095,
+     "role": "target"
+    },
+    {
+     "x": 15.0,
+     "y": -8.2,
+     "yaw": 0,
+     "sx": 0.12,
+     "sy": 0.8,
+     "h": 0.5,
+     "role": "ignore"
+    },
+    {
+     "x": 15.0,
+     "y": -9.8,
+     "yaw": 0,
+     "sx": 0.12,
+     "sy": 0.8,
+     "h": 0.5,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0
+   ],
+   "lats": [
+    -0.06,
+    0.06
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": 15.0,
+   "cy": -9.0
+  }
+ ]
+}

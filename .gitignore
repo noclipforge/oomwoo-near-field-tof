@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# bench Wi-Fi credentials and OTA password (never committed)
+bench/firmware/bench_logger/wifi_secrets.h
+bench/firmware/bench_logger/build/

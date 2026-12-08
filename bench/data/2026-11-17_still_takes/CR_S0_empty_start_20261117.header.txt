@@ -1,0 +1,24 @@
+# WARN sensor 1 no data for 2 s
+# WARN sensor 1 no data for 2 s
+#FW,bench_logger 0.6.1 (compact, 1 MHz, 1-2 sensors, USBHOLD) build Nov 16 2026
+#BOOT,reset_reason=1
+#DRIVER,VL53L7CX_1.2.3
+#COMMON,i2c_hz=1000000,baud=460800,num_sensors=2,two_buses=1
+#CFG_FMT,compact,line=C,sensor,frame,ts_ms,temp_c,T,nzones,payload,xor8hex;payload=per zone: nt(1 char) then per target slot 11 chars=dist_mm(int16)|status8<<16|signal24<<24|sigma16<<48; digits are base64 MSB first, alphabet 0-9A-Za-z-_;xor8=XOR of line bytes from C to end of payload as 2 hex;ambient_spads_sent=no
+# init sensor 0 (takes several seconds)...
+#CFG,sensor=0,addr8=0x52,bus=Wire,res=8x8,hz=10,target_order=closest,integration_ms=10,sharpener_pct=14,targets_per_zone=2
+# init sensor 1 (takes several seconds)...
+#CFG,sensor=1,addr8=0x52,bus=Wire1,res=8x8,hz=10,target_order=closest,integration_ms=10,sharpener_pct=14,targets_per_zone=2
+# I2C scan Wire (GPIO21/22) (7-bit addresses found): 0x29
+# I2C scan Wire1 (sensor 1 bus) (7-bit addresses found): 0x29
+#READY
+#WDT,on,10s
+#CFG,usbhold=1 (Wi-Fi off until the next boot; no Wi-Fi restart)
+#CFG,changed,sensor=0,sharpener_pct=13,integration_ms=10,err=0
+#CFG,changed,sensor=1,sharpener_pct=13,integration_ms=10,err=0
+#PC,requested_secs=10
+#PC,neato_requested=<port>
+#PC,scene=empty
+#PC,rts_pulses=1
+#PC,take_start
+#PC,good_frames=203,bad_frames=0,errors=0,secs=10.1

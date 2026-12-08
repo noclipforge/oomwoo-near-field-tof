@@ -1,0 +1,148 @@
+{
+ "arena": {
+  "x0": -4.5,
+  "x1": 4.5,
+  "y0": -9.5,
+  "y1": 12.5
+ },
+ "objects": {
+  "cable": {
+   "x": 0.0,
+   "y": -7.0,
+   "yaw": 0.0,
+   "sx": 0.01,
+   "sy": 0.6,
+   "h": 0.01,
+   "kind": "cylinder",
+   "group": "tuned",
+   "trap": false,
+   "control": false
+  },
+  "sock": {
+   "x": 0.0,
+   "y": -3.5,
+   "yaw": 0.0,
+   "sx": 0.08,
+   "sy": 0.2,
+   "h": 0.03,
+   "kind": "box",
+   "group": "tuned",
+   "trap": false,
+   "control": false
+  },
+  "shoe": {
+   "x": 0.0,
+   "y": 0.0,
+   "yaw": 0.0,
+   "sx": 0.1,
+   "sy": 0.28,
+   "h": 0.06,
+   "kind": "box",
+   "group": "tuned",
+   "trap": false,
+   "control": false
+  },
+  "bar": {
+   "x": 0.0,
+   "y": 3.5,
+   "yaw": 0.0,
+   "sx": 0.03,
+   "sy": 0.5,
+   "h": 0.02,
+   "kind": "box",
+   "group": "tuned",
+   "trap": false,
+   "control": false
+  },
+  "rug": {
+   "x": 0.0,
+   "y": 7.0,
+   "yaw": 0.0,
+   "sx": 0.6,
+   "sy": 0.8,
+   "h": 0.003,
+   "kind": "box",
+   "group": "tuned",
+   "trap": true,
+   "control": false
+  },
+  "post": {
+   "x": -3.6,
+   "y": 0.0,
+   "yaw": 0.0,
+   "sx": 0.2,
+   "sy": 0.2,
+   "h": 0.4,
+   "kind": "box",
+   "group": "tuned",
+   "trap": false,
+   "control": true
+  },
+  "cable_h": {
+   "x": 2.8,
+   "y": -8.0,
+   "yaw": 0.3490658503988659,
+   "sx": 0.012,
+   "sy": 0.5,
+   "h": 0.012,
+   "kind": "cylinder",
+   "group": "heldout",
+   "trap": false
+  },
+  "sock_h": {
+   "x": 2.8,
+   "y": -5.0,
+   "yaw": -0.6108652381980153,
+   "sx": 0.07,
+   "sy": 0.18,
+   "h": 0.035,
+   "kind": "box",
+   "group": "heldout",
+   "trap": false
+  },
+  "shoe_h": {
+   "x": 2.8,
+   "y": -2.0,
+   "yaw": 0.2617993877991494,
+   "sx": 0.09,
+   "sy": 0.25,
+   "h": 0.05,
+   "kind": "box",
+   "group": "heldout",
+   "trap": false
+  },
+  "bar_h": {
+   "x": 2.8,
+   "y": 1.0,
+   "yaw": -0.4363323129985824,
+   "sx": 0.025,
+   "sy": 0.4,
+   "h": 0.02,
+   "kind": "box",
+   "group": "heldout",
+   "trap": false
+  },
+  "rug_h": {
+   "x": 2.8,
+   "y": 4.0,
+   "yaw": 0.5235987755982988,
+   "sx": 0.5,
+   "sy": 0.7,
+   "h": 0.003,
+   "kind": "box",
+   "group": "heldout",
+   "trap": true
+  },
+  "step": {
+   "x": 0.4,
+   "y": 10.5,
+   "yaw": 0.0,
+   "sx": 0.8,
+   "sy": 0.8,
+   "h": 0.02,
+   "kind": "ramp",
+   "group": "tuned",
+   "climb": true
+  }
+ }
+}

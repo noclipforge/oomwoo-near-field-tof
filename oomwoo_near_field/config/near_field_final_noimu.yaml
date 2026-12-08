@@ -1,0 +1,12 @@
+# Profile "final_noimu": final without the IMU attitude input, loaded after near_field.yaml + near_field_lowcpu.yaml
+# (launch: profile:=final_noimu).  The node does not subscribe to the IMU (imu_topic ''), the core fits pitch/roll from
+# the cloud (use_attitude false: an attitude would be ignored even if one were passed, e.g. by a replay).
+# Must equal core.PROFILES['final_noimu'] (tests/test_core_profiles.py).
+near_field_node:
+  ros__parameters:
+    imu_topic: ''
+    use_attitude: false
+    att_adapt: true          # inert without attitude (only the IMU path learns a slope offset)
+    rough_adapt: true
+    rough_max: 0.010
+    health: false

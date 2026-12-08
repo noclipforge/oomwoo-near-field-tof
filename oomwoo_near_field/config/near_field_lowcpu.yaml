@@ -1,0 +1,13 @@
+# Low-CPU overrides, loaded after near_field.yaml (launch: profile:=lowcpu).  Every item here is
+# output-neutral for detection (checked by replay equality and a closed-loop accuracy check).
+# Needs /odom (odom -> base_footprint planar pose) and /imu.
+near_field_node:
+  ros__parameters:
+    lean: true               # sort/sum based statistics (bit-for-bit equal outputs on the replay set)
+    fast_empty: true         # skip memory bookkeeping while empty
+    fast_cloud: true         # numpy bytes instead of create_cloud(list)
+    publish_on_demand: true  # clouds/markers only built while somebody subscribes
+    aux_rate_hz: 5.0         # floor cloud + markers at most 5 Hz
+    imu_raw: true            # parse /imu from raw CDR (~100 Hz topic)
+    pose_source: odom        # raw /odom (interpolated at the cloud stamp); falls back to tf2 if no /odom
+    tf_wait_s: 0.0           # never block the executor waiting for a TF

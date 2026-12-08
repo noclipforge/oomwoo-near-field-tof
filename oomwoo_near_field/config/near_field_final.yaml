@@ -1,0 +1,10 @@
+# Profile "final" = the older detector the ROS 2 node runs, loaded after near_field.yaml + near_field_lowcpu.yaml
+# (launch: profile:=final).  Pins the feature flags explicitly so the profile cannot change when a default does.
+# Must equal core.PROFILES['final'] (tests/test_core_profiles.py); its resolved parameter set is hashed in
+# config/PROFILES_HASHES.json.
+near_field_node:
+  ros__parameters:
+    att_adapt: true          # learn the floor slope offset from the grazing row (IMU pitch is not floor slope)
+    rough_adapt: true        # raise the thresholds on a rough floor (carpet pile) ...
+    rough_max: 0.010         # ... by at most 10 mm
+    health: false

@@ -1,0 +1,228 @@
+{
+ "arena": {
+  "x0": -19.0,
+  "x1": 19.0,
+  "y0": -19.0,
+  "y1": -11.0
+ },
+ "cells": [
+  {
+   "name": "db_carpet_thin_5",
+   "cat": "dev carpet edge 5 mm, bevelled 1:4",
+   "group": "devbevel",
+   "kind": "climb",
+   "rects": [
+    {
+     "x": -14.1,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 1.44,
+     "sy": 2.4,
+     "h": 0.005,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    0.0,
+    0.1
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "pile_thin"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": -15.0,
+   "cy": -15.0
+  },
+  {
+   "name": "db_carpet_normal_10",
+   "cat": "dev carpet edge 10 mm, bevelled 1:6",
+   "group": "devbevel",
+   "kind": "climb",
+   "rects": [
+    {
+     "x": -8.1,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 1.52,
+     "sy": 2.4,
+     "h": 0.01,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    0.0,
+    0.1
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "pile_normal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": -9.0,
+   "cy": -15.0
+  },
+  {
+   "name": "db_carpet_thin_7",
+   "cat": "dev carpet edge 7 mm, bevelled 1:4",
+   "group": "devbevel",
+   "kind": "climb",
+   "rects": [
+    {
+     "x": -2.1,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 1.456,
+     "sy": 2.4,
+     "h": 0.007,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    10
+   ],
+   "lats": [
+    -0.1,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "pile_thin"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": -3.0,
+   "cy": -15.0
+  },
+  {
+   "name": "db_door_6",
+   "cat": "dev door threshold 6 mm, bevelled 1:4",
+   "group": "devbevel",
+   "kind": "climb",
+   "rects": [
+    {
+     "x": 3.0,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 0.088,
+     "sy": 0.9,
+     "h": 0.006,
+     "role": "target"
+    },
+    {
+     "x": 3.0,
+     "y": -14.15,
+     "yaw": 0,
+     "sx": 0.12,
+     "sy": 0.8,
+     "h": 0.5,
+     "role": "ignore"
+    },
+    {
+     "x": 3.0,
+     "y": -15.85,
+     "yaw": 0,
+     "sx": 0.12,
+     "sy": 0.8,
+     "h": 0.5,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0
+   ],
+   "lats": [
+    0.0,
+    0.08
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": 3.0,
+   "cy": -15.0
+  },
+  {
+   "name": "db_door_9",
+   "cat": "dev door threshold 9 mm, bevelled 1:5",
+   "group": "devbevel",
+   "kind": "climb",
+   "rects": [
+    {
+     "x": 9.0,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 0.13,
+     "sy": 0.9,
+     "h": 0.009,
+     "role": "target"
+    },
+    {
+     "x": 9.0,
+     "y": -14.15,
+     "yaw": 0,
+     "sx": 0.12,
+     "sy": 0.8,
+     "h": 0.5,
+     "role": "ignore"
+    },
+    {
+     "x": 9.0,
+     "y": -15.85,
+     "yaw": 0,
+     "sx": 0.12,
+     "sy": 0.8,
+     "h": 0.5,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0
+   ],
+   "lats": [
+    -0.08,
+    0.04
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": 9.0,
+   "cy": -15.0
+  }
+ ]
+}

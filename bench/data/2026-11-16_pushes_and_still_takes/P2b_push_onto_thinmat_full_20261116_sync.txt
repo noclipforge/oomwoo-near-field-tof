@@ -1,0 +1,3 @@
+sensor 0: pc_time_s = board_ts_ms/1000 + -13.1253  (min-delay estimate over 201 frames)
+sensor 1: pc_time_s = board_ts_ms/1000 + -13.1253  (min-delay estimate over 200 frames)
+events: ['go@3.0', 'hold@18.0']

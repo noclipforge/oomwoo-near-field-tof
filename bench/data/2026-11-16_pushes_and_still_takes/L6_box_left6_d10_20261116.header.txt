@@ -1,0 +1,9 @@
+#CFG,usbhold=1 (Wi-Fi off until the next boot; no Wi-Fi restart)
+#CFG,changed,sensor=0,sharpener_pct=13,integration_ms=10,err=0
+#CFG,changed,sensor=1,sharpener_pct=13,integration_ms=10,err=0
+#PC,requested_secs=12
+#PC,neato_requested=none
+#PC,scene=object
+#PC,rts_pulses=0
+#PC,take_start
+#PC,good_frames=241,bad_frames=0,errors=0,secs=12.0

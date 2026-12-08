@@ -1,0 +1,875 @@
+<?xml version="1.0"?>
+<sdf version="1.10">
+  <world name="default">
+    <scene>
+      <shadows>false</shadows>
+      <ambient>0.4 0.4 0.4 1</ambient>
+      <background>0.7 0.7 0.7 1</background>
+    </scene>
+    <physics type="ode">
+      <real_time_update_rate>1000</real_time_update_rate>
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1</real_time_factor>
+    </physics>
+    <plugin name="gz::sim::systems::Physics" filename="gz-sim-physics-system"/>
+    <plugin name="gz::sim::systems::UserCommands" filename="gz-sim-user-commands-system"/>
+    <plugin name="gz::sim::systems::SceneBroadcaster" filename="gz-sim-scene-broadcaster-system"/>
+    <plugin name="gz::sim::systems::Sensors" filename="gz-sim-sensors-system">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+    <plugin name="gz::sim::systems::Imu" filename="gz-sim-imu-system"/>
+    <plugin name="gz::sim::systems::Contact" filename="gz-sim-contact-system"/>
+    <gravity>0 0 -9.8</gravity>
+    <light type="directional" name="sun">
+      <cast_shadows>false</cast_shadows>
+      <pose>0 0 10 0 0 0</pose>
+      <diffuse>0.9 0.9 0.9 1</diffuse>
+      <direction>-0.3 0.2 -1</direction>
+    </light>
+    <model name="ground_plane">
+      <static>true</static>
+      <link name="link">
+        <collision name="collision">
+          <geometry><plane><normal>0 0 1</normal><size>60 60</size></plane></geometry>
+          <surface><friction><ode><mu>1.0</mu><mu2>1.0</mu2></ode></friction></surface>
+        </collision>
+        <visual name="visual">
+          <geometry><plane><normal>0 0 1</normal><size>60 60</size></plane></geometry>
+          <material><ambient>0.6 0.55 0.45 1</ambient><diffuse>0.6 0.55 0.45 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name="wall_n">
+      <static>true</static>
+      <pose>0.0 13.05 0.3 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>38.2 0.1 0.6</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>38.2 0.1 0.6</size></box></geometry>
+          <material><ambient>0.9 0.9 0.9 1</ambient><diffuse>0.9 0.9 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="wall_s">
+      <static>true</static>
+      <pose>0.0 -19.05 0.3 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>38.2 0.1 0.6</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>38.2 0.1 0.6</size></box></geometry>
+          <material><ambient>0.9 0.9 0.9 1</ambient><diffuse>0.9 0.9 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="wall_e">
+      <static>true</static>
+      <pose>19.05 -3.0 0.3 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.1 32.0 0.6</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.1 32.0 0.6</size></box></geometry>
+          <material><ambient>0.9 0.9 0.9 1</ambient><diffuse>0.9 0.9 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="wall_w">
+      <static>true</static>
+      <pose>-19.05 -3.0 0.3 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.1 32.0 0.6</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.1 32.0 0.6</size></box></geometry>
+          <material><ambient>0.9 0.9 0.9 1</ambient><diffuse>0.9 0.9 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_shoe_flat_280_0">
+      <static>true</static>
+      <pose>-15.0 -15.0 0.01 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.1 0.28 0.02</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.1 0.28 0.02</size></box></geometry>
+          <material><ambient>0.85 0.85 0.8 1</ambient><diffuse>0.85 0.85 0.8 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_shoe_flat_280_1">
+      <static>true</static>
+      <pose>-15.0 -15.0784 0.05 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.09000000000000001 0.12320000000000002 0.06</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.09000000000000001 0.12320000000000002 0.06</size></box></geometry>
+          <material><ambient>0.15 0.15 0.2 1</ambient><diffuse>0.15 0.15 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_shoe_flat_280_2">
+      <static>true</static>
+      <pose>-15.0 -14.9804 0.0455 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.08000000000000002 0.0728 0.051</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.08000000000000002 0.0728 0.051</size></box></geometry>
+          <material><ambient>0.15 0.15 0.2 1</ambient><diffuse>0.15 0.15 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_shoe_flat_280_3">
+      <static>true</static>
+      <pose>-15.0 -14.902 0.0365 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.09000000000000001 0.084 0.033</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.09000000000000001 0.084 0.033</size></box></geometry>
+          <material><ambient>0.15 0.15 0.2 1</ambient><diffuse>0.15 0.15 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_shoe_yawed_200_0">
+      <static>true</static>
+      <pose>-9.0 -15.0 0.01 0 0 0.872665</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.08 0.2 0.02</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.08 0.2 0.02</size></box></geometry>
+          <material><ambient>0.85 0.85 0.8 1</ambient><diffuse>0.85 0.85 0.8 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_shoe_yawed_200_1">
+      <static>true</static>
+      <pose>-8.957102 -15.035996 0.0375 0 0 0.872665</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.07200000000000001 0.08800000000000001 0.035</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.07200000000000001 0.08800000000000001 0.035</size></box></geometry>
+          <material><ambient>0.5 0.2 0.15 1</ambient><diffuse>0.5 0.2 0.15 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_shoe_yawed_200_2">
+      <static>true</static>
+      <pose>-9.010725 -14.991001 0.034875 0 0 0.872665</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.064 0.052000000000000005 0.029750000000000002</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.064 0.052000000000000005 0.029750000000000002</size></box></geometry>
+          <material><ambient>0.5 0.2 0.15 1</ambient><diffuse>0.5 0.2 0.15 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_shoe_yawed_200_3">
+      <static>true</static>
+      <pose>-9.053623 -14.955005 0.029625 0 0 0.872665</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.07200000000000001 0.06 0.019250000000000003</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.07200000000000001 0.06 0.019250000000000003</size></box></geometry>
+          <material><ambient>0.5 0.2 0.15 1</ambient><diffuse>0.5 0.2 0.15 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_shoe_side_280_0">
+      <static>true</static>
+      <pose>-3.033807 -14.990941 0.05 0 0 -0.261799</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.02 0.28 0.1</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.02 0.28 0.1</size></box></geometry>
+          <material><ambient>0.85 0.85 0.8 1</ambient><diffuse>0.85 0.85 0.8 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_shoe_side_280_1">
+      <static>true</static>
+      <pose>-3.010632 -15.078317 0.05 0 0 -0.261799</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.06999999999999999 0.12320000000000002 0.1</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.06999999999999999 0.12320000000000002 0.1</size></box></geometry>
+          <material><ambient>0.15 0.15 0.2 1</ambient><diffuse>0.15 0.15 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_shoe_side_280_2">
+      <static>true</static>
+      <pose>-2.994927 -14.981068 0.05 0 0 -0.261799</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.055999999999999994 0.0728 0.1</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.055999999999999994 0.0728 0.1</size></box></geometry>
+          <material><ambient>0.15 0.15 0.2 1</ambient><diffuse>0.15 0.15 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_shoe_side_280_3">
+      <static>true</static>
+      <pose>-2.979465 -14.904045 0.045 0 0 -0.261799</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.0385 0.084 0.09000000000000001</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.0385 0.084 0.09000000000000001</size></box></geometry>
+          <material><ambient>0.15 0.15 0.2 1</ambient><diffuse>0.15 0.15 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_shoe_slipper_250_0">
+      <static>true</static>
+      <pose>3.0 -15.0 0.01 0 0 0.349066</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.1 0.25 0.02</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.1 0.25 0.02</size></box></geometry>
+          <material><ambient>0.85 0.85 0.8 1</ambient><diffuse>0.85 0.85 0.8 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_shoe_slipper_250_1">
+      <static>true</static>
+      <pose>3.023941 -15.065778 0.0275 0 0 0.349066</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.09000000000000001 0.11 0.015000000000000003</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.09000000000000001 0.11 0.015000000000000003</size></box></geometry>
+          <material><ambient>0.4 0.5 0.4 1</ambient><diffuse>0.4 0.5 0.4 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_shoe_slipper_250_2">
+      <static>true</static>
+      <pose>2.994015 -14.983555 0.026375 0 0 0.349066</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.08000000000000002 0.065 0.012750000000000003</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.08000000000000002 0.065 0.012750000000000003</size></box></geometry>
+          <material><ambient>0.4 0.5 0.4 1</ambient><diffuse>0.4 0.5 0.4 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_shoe_slipper_250_3">
+      <static>true</static>
+      <pose>2.970073 -14.917777 0.024125 0 0 0.349066</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.09000000000000001 0.075 0.008250000000000002</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.09000000000000001 0.075 0.008250000000000002</size></box></geometry>
+          <material><ambient>0.4 0.5 0.4 1</ambient><diffuse>0.4 0.5 0.4 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_pw_dark_30_0"><static>true</static><pose>9.0 -15.0 0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.015</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.015</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rfc_pw_dark_55_0"><static>true</static><pose>14.992025 -15.0 0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.022</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.022</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rfc_pw_dark_55_1"><static>true</static><pose>15.017875 -14.9934 -0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.0121</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.0121</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rfc_pw_dark_55_2"><static>true</static><pose>15.005775 -15.0121 0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.00935</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.00935</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rfc_pw_dark_80_0"><static>true</static><pose>-15.0126 -8.9994 0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.03</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.03</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rfc_pw_dark_80_1"><static>true</static><pose>-14.975 -8.9898 0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.0176</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.0176</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rfc_pw_dark_80_2"><static>true</static><pose>-14.9926 -9.017 0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.0136</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.0136</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rfc_pw_light_30_0"><static>true</static><pose>-9.0 -9.0 0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.015</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.015</radius></sphere></geometry><material><ambient>0.85 0.8 0.6 1</ambient><diffuse>0.85 0.8 0.6 1</diffuse></material></visual>
+    </link></model>
+    <model name="rfc_pw_light_55_0"><static>true</static><pose>-3.007975 -9.0 0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.022</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.022</radius></sphere></geometry><material><ambient>0.85 0.8 0.6 1</ambient><diffuse>0.85 0.8 0.6 1</diffuse></material></visual>
+    </link></model>
+    <model name="rfc_pw_light_55_1"><static>true</static><pose>-2.982125 -8.9934 -0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.0121</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.0121</radius></sphere></geometry><material><ambient>0.85 0.8 0.6 1</ambient><diffuse>0.85 0.8 0.6 1</diffuse></material></visual>
+    </link></model>
+    <model name="rfc_pw_light_55_2"><static>true</static><pose>-2.994225 -9.0121 0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.00935</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.00935</radius></sphere></geometry><material><ambient>0.85 0.8 0.6 1</ambient><diffuse>0.85 0.8 0.6 1</diffuse></material></visual>
+    </link></model>
+    <model name="rfc_pw_light_80_0"><static>true</static><pose>2.9874 -8.9994 0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.03</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.03</radius></sphere></geometry><material><ambient>0.85 0.8 0.6 1</ambient><diffuse>0.85 0.8 0.6 1</diffuse></material></visual>
+    </link></model>
+    <model name="rfc_pw_light_80_1"><static>true</static><pose>3.025 -8.9898 0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.0176</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.0176</radius></sphere></geometry><material><ambient>0.85 0.8 0.6 1</ambient><diffuse>0.85 0.8 0.6 1</diffuse></material></visual>
+    </link></model>
+    <model name="rfc_pw_light_80_2"><static>true</static><pose>3.0074 -9.017 0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.0136</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.0136</radius></sphere></geometry><material><ambient>0.85 0.8 0.6 1</ambient><diffuse>0.85 0.8 0.6 1</diffuse></material></visual>
+    </link></model>
+    <model name="rfc_torture_0">
+      <static>true</static>
+      <pose>8.94 -9.085 0.0125 0 0 0.261799</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.07 0.15 0.025</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.07 0.15 0.025</size></box></geometry>
+          <material><ambient>0.85 0.85 0.9 1</ambient><diffuse>0.85 0.85 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_torture_1">
+      <static>true</static>
+      <pose>9.07 -9.09 0.003 1.5707963267948966 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.003</radius><length>0.11</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.003</radius><length>0.11</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_torture_2">
+      <static>true</static>
+      <pose>9.07 -9.09 0.009 1.5707963267948966 0 1.047198</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.003</radius><length>0.11</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.003</radius><length>0.11</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_torture_3">
+      <static>true</static>
+      <pose>9.07 -9.09 0.015 1.5707963267948966 0 2.094395</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.003</radius><length>0.11</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.003</radius><length>0.11</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_torture_4">
+      <static>true</static>
+      <pose>9.03 -8.96 0.015 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.045 0.045 0.03</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.045 0.045 0.03</size></box></geometry>
+          <material><ambient>0.2 0.4 0.9 1</ambient><diffuse>0.2 0.4 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_torture_5"><static>true</static><pose>9.03 -8.96 0.05 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.02</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.02</radius></sphere></geometry><material><ambient>0.9 0.8 0.1 1</ambient><diffuse>0.9 0.8 0.1 1</diffuse></material></visual>
+    </link></model>
+    <model name="rfc_torture_6"><static>true</static><pose>9.11 -8.95 0.001 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><cylinder><radius>0.013</radius><length>0.002</length></cylinder></geometry></collision>
+      <visual name="v"><geometry><cylinder><radius>0.013</radius><length>0.002</length></cylinder></geometry><material><ambient>0.75 0.7 0.3 1</ambient><diffuse>0.75 0.7 0.3 1</diffuse></material></visual>
+    </link></model>
+    <model name="rfc_torture_7">
+      <static>true</static>
+      <pose>9.011986 -8.87375 0.0025 1.5707963267948966 0 0.261799</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_torture_8">
+      <static>true</static>
+      <pose>9.000736 -8.854264 0.0025 1.5707963267948966 0 0.785398</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_torture_9">
+      <static>true</static>
+      <pose>8.98125 -8.843014 0.0025 1.5707963267948966 0 1.308997</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_torture_10">
+      <static>true</static>
+      <pose>8.95875 -8.843014 0.0025 1.5707963267948966 0 -4.45059</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_torture_11">
+      <static>true</static>
+      <pose>8.939264 -8.854264 0.0025 1.5707963267948966 0 -3.926991</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_torture_12">
+      <static>true</static>
+      <pose>8.928014 -8.87375 0.0025 1.5707963267948966 0 -3.403392</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_torture_13">
+      <static>true</static>
+      <pose>8.928014 -8.89625 0.0025 1.5707963267948966 0 -2.879793</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_torture_14">
+      <static>true</static>
+      <pose>8.939264 -8.915736 0.0025 1.5707963267948966 0 -2.356194</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_torture_15">
+      <static>true</static>
+      <pose>8.95875 -8.926986 0.0025 1.5707963267948966 0 -1.832596</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_torture_16">
+      <static>true</static>
+      <pose>8.98125 -8.926986 0.0025 1.5707963267948966 0 -1.308997</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_torture_17">
+      <static>true</static>
+      <pose>9.000736 -8.915736 0.0025 1.5707963267948966 0 -0.785398</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_torture_18">
+      <static>true</static>
+      <pose>9.011986 -8.89625 0.0025 1.5707963267948966 0 -0.261799</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_rug_thin_item10_0">
+      <static>true</static>
+      <pose>15.0 -9.0 0.005 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.08 0.08 0.01</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.08 0.08 0.01</size></box></geometry>
+          <material><ambient>0.45 0.2 0.2 1</ambient><diffuse>0.45 0.2 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_rug_thin_item10_1">
+      <static>true</static>
+      <pose>15.0 -9.0 0.0025 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>5.0 5.0 0.005</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>5.0 5.0 0.005</size></box></geometry>
+          <material><ambient>0.45 0.2 0.2 1</ambient><diffuse>0.45 0.2 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_rug_normal_item20_0">
+      <static>true</static>
+      <pose>-15.0 -3.0 0.01 0 0 0.174533</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.06 0.12 0.02</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.06 0.12 0.02</size></box></geometry>
+          <material><ambient>0.45 0.2 0.2 1</ambient><diffuse>0.45 0.2 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_rug_normal_item20_1">
+      <static>true</static>
+      <pose>-15.0 -3.0 0.005 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>5.0 5.0 0.01</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>5.0 5.0 0.01</size></box></geometry>
+          <material><ambient>0.45 0.2 0.2 1</ambient><diffuse>0.45 0.2 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_rug_normal_empty_0">
+      <static>true</static>
+      <pose>-9.0 -3.0 0.005 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>5.0 5.0 0.01</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>5.0 5.0 0.01</size></box></geometry>
+          <material><ambient>0.45 0.2 0.2 1</ambient><diffuse>0.45 0.2 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_th20_square_0">
+      <static>true</static>
+      <pose>-3.0 -3.0 0.01 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.04 0.9 0.02</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.04 0.9 0.02</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_th20_square_1">
+      <static>true</static>
+      <pose>-3.0 -2.15 0.25 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.12 0.8 0.5</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.12 0.8 0.5</size></box></geometry>
+          <material><ambient>0.9 0.9 0.9 1</ambient><diffuse>0.9 0.9 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_th20_square_2">
+      <static>true</static>
+      <pose>-3.0 -3.85 0.25 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.12 0.8 0.5</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.12 0.8 0.5</size></box></geometry>
+          <material><ambient>0.9 0.9 0.9 1</ambient><diffuse>0.9 0.9 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_th20_bevel_1_4_0">
+      <static>true</static>
+      <pose>3.0 -2.15 0.25 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.12 0.8 0.5</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.12 0.8 0.5</size></box></geometry>
+          <material><ambient>0.9 0.9 0.9 1</ambient><diffuse>0.9 0.9 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_th20_bevel_1_4_1">
+      <static>true</static>
+      <pose>3.0 -3.85 0.25 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.12 0.8 0.5</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.12 0.8 0.5</size></box></geometry>
+          <material><ambient>0.9 0.9 0.9 1</ambient><diffuse>0.9 0.9 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_th20_bevel_1_4_2_up">
+      <static>true</static>
+      <pose>2.942425 -3.000000 0.000299 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.082462 0.900000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.082462 0.900000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_th20_bevel_1_4_2_top">
+      <static>true</static>
+      <pose>3.000000 -3.000000 0.010000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.040000 0.900000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.040000 0.900000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_th20_bevel_1_4_2_down">
+      <static>true</static>
+      <pose>3.057575 -3.000000 0.000299 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.082462 0.900000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.082462 0.900000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_ribbon_across_0">
+      <static>true</static>
+      <pose>9.0 -3.0 0.0015 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.012 0.6 0.003</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.012 0.6 0.003</size></box></geometry>
+          <material><ambient>0.9 0.9 0.85 1</ambient><diffuse>0.9 0.9 0.85 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_ribbon_diag40_0">
+      <static>true</static>
+      <pose>15.0 -3.0 0.0015 0 0 0.698132</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.012 0.6 0.003</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.012 0.6 0.003</size></box></geometry>
+          <material><ambient>0.9 0.9 0.85 1</ambient><diffuse>0.9 0.9 0.85 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_hl_02_0">
+      <static>true</static>
+      <pose>-15.0 3.0 0.001 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.06 0.06 0.002</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.06 0.06 0.002</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_hl_05_0">
+      <static>true</static>
+      <pose>-9.0 3.0 0.0025 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.06 0.06 0.005</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.06 0.06 0.005</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_hl_10_0">
+      <static>true</static>
+      <pose>-3.0 3.0 0.005 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.06 0.06 0.01</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.06 0.06 0.01</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_hl_20_0">
+      <static>true</static>
+      <pose>3.0 3.0 0.01 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.06 0.06 0.02</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.06 0.06 0.02</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_hl_40_0">
+      <static>true</static>
+      <pose>9.0 3.0 0.02 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.06 0.06 0.04</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.06 0.06 0.04</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_shoe_flat_280_wood_0">
+      <static>true</static>
+      <pose>15.0 3.0 0.01 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.1 0.28 0.02</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.1 0.28 0.02</size></box></geometry>
+          <material><ambient>0.85 0.85 0.8 1</ambient><diffuse>0.85 0.85 0.8 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_shoe_flat_280_wood_1">
+      <static>true</static>
+      <pose>15.0 2.9216 0.05 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.09000000000000001 0.12320000000000002 0.06</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.09000000000000001 0.12320000000000002 0.06</size></box></geometry>
+          <material><ambient>0.15 0.15 0.2 1</ambient><diffuse>0.15 0.15 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_shoe_flat_280_wood_2">
+      <static>true</static>
+      <pose>15.0 3.0196 0.0455 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.08000000000000002 0.0728 0.051</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.08000000000000002 0.0728 0.051</size></box></geometry>
+          <material><ambient>0.15 0.15 0.2 1</ambient><diffuse>0.15 0.15 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_shoe_flat_280_wood_3">
+      <static>true</static>
+      <pose>15.0 3.098 0.0365 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.09000000000000001 0.084 0.033</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.09000000000000001 0.084 0.033</size></box></geometry>
+          <material><ambient>0.15 0.15 0.2 1</ambient><diffuse>0.15 0.15 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_shoe_flat_280_wood_4"><static>true</static><pose>15.0 3.0 -0.0045 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><box><size>5.6 5.6 0.01</size></box></geometry>
+        <surface><friction><ode><mu>0.5</mu><mu2>0.5</mu2></ode></friction></surface></collision>
+      <visual name="v"><geometry><box><size>5.6 5.6 0.01</size></box></geometry><material><ambient>0.55 0.38 0.2 1</ambient><diffuse>0.55 0.38 0.2 1</diffuse></material></visual>
+    </link></model>
+    <model name="rfc_pw_dark_55_wood_0"><static>true</static><pose>-15.007975 9.0 0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.022</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.022</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rfc_pw_dark_55_wood_1"><static>true</static><pose>-14.982125 9.0066 -0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.0121</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.0121</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rfc_pw_dark_55_wood_2"><static>true</static><pose>-14.994225 8.9879 0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.00935</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.00935</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rfc_pw_dark_55_wood_3"><static>true</static><pose>-15.0 9.0 -0.0045 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><box><size>5.6 5.6 0.01</size></box></geometry>
+        <surface><friction><ode><mu>0.5</mu><mu2>0.5</mu2></ode></friction></surface></collision>
+      <visual name="v"><geometry><box><size>5.6 5.6 0.01</size></box></geometry><material><ambient>0.55 0.38 0.2 1</ambient><diffuse>0.55 0.38 0.2 1</diffuse></material></visual>
+    </link></model>
+    <model name="rfc_pw_light_55_wood_0"><static>true</static><pose>-9.007975 9.0 0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.022</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.022</radius></sphere></geometry><material><ambient>0.85 0.8 0.6 1</ambient><diffuse>0.85 0.8 0.6 1</diffuse></material></visual>
+    </link></model>
+    <model name="rfc_pw_light_55_wood_1"><static>true</static><pose>-8.982125 9.0066 -0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.0121</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.0121</radius></sphere></geometry><material><ambient>0.85 0.8 0.6 1</ambient><diffuse>0.85 0.8 0.6 1</diffuse></material></visual>
+    </link></model>
+    <model name="rfc_pw_light_55_wood_2"><static>true</static><pose>-8.994225 8.9879 0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.00935</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.00935</radius></sphere></geometry><material><ambient>0.85 0.8 0.6 1</ambient><diffuse>0.85 0.8 0.6 1</diffuse></material></visual>
+    </link></model>
+    <model name="rfc_pw_light_55_wood_3"><static>true</static><pose>-9.0 9.0 -0.0045 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><box><size>5.6 5.6 0.01</size></box></geometry>
+        <surface><friction><ode><mu>0.5</mu><mu2>0.5</mu2></ode></friction></surface></collision>
+      <visual name="v"><geometry><box><size>5.6 5.6 0.01</size></box></geometry><material><ambient>0.55 0.38 0.2 1</ambient><diffuse>0.55 0.38 0.2 1</diffuse></material></visual>
+    </link></model>
+    <model name="rfc_ribbon_across_wood_0">
+      <static>true</static>
+      <pose>-3.0 9.0 0.0015 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.012 0.6 0.003</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.012 0.6 0.003</size></box></geometry>
+          <material><ambient>0.9 0.9 0.85 1</ambient><diffuse>0.9 0.9 0.85 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_ribbon_across_wood_1"><static>true</static><pose>-3.0 9.0 -0.0045 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><box><size>5.6 5.6 0.01</size></box></geometry>
+        <surface><friction><ode><mu>0.5</mu><mu2>0.5</mu2></ode></friction></surface></collision>
+      <visual name="v"><geometry><box><size>5.6 5.6 0.01</size></box></geometry><material><ambient>0.55 0.38 0.2 1</ambient><diffuse>0.55 0.38 0.2 1</diffuse></material></visual>
+    </link></model>
+    <model name="rfc_torture_wood_0">
+      <static>true</static>
+      <pose>2.94 8.915 0.0125 0 0 0.261799</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.07 0.15 0.025</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.07 0.15 0.025</size></box></geometry>
+          <material><ambient>0.85 0.85 0.9 1</ambient><diffuse>0.85 0.85 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_torture_wood_1">
+      <static>true</static>
+      <pose>3.07 8.91 0.003 1.5707963267948966 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.003</radius><length>0.11</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.003</radius><length>0.11</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_torture_wood_2">
+      <static>true</static>
+      <pose>3.07 8.91 0.009 1.5707963267948966 0 1.047198</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.003</radius><length>0.11</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.003</radius><length>0.11</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_torture_wood_3">
+      <static>true</static>
+      <pose>3.07 8.91 0.015 1.5707963267948966 0 2.094395</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.003</radius><length>0.11</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.003</radius><length>0.11</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_torture_wood_4">
+      <static>true</static>
+      <pose>3.03 9.04 0.015 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.045 0.045 0.03</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.045 0.045 0.03</size></box></geometry>
+          <material><ambient>0.2 0.4 0.9 1</ambient><diffuse>0.2 0.4 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_torture_wood_5"><static>true</static><pose>3.03 9.04 0.05 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.02</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.02</radius></sphere></geometry><material><ambient>0.9 0.8 0.1 1</ambient><diffuse>0.9 0.8 0.1 1</diffuse></material></visual>
+    </link></model>
+    <model name="rfc_torture_wood_6"><static>true</static><pose>3.11 9.05 0.001 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><cylinder><radius>0.013</radius><length>0.002</length></cylinder></geometry></collision>
+      <visual name="v"><geometry><cylinder><radius>0.013</radius><length>0.002</length></cylinder></geometry><material><ambient>0.75 0.7 0.3 1</ambient><diffuse>0.75 0.7 0.3 1</diffuse></material></visual>
+    </link></model>
+    <model name="rfc_torture_wood_7">
+      <static>true</static>
+      <pose>3.011986 9.12625 0.0025 1.5707963267948966 0 0.261799</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_torture_wood_8">
+      <static>true</static>
+      <pose>3.000736 9.145736 0.0025 1.5707963267948966 0 0.785398</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_torture_wood_9">
+      <static>true</static>
+      <pose>2.98125 9.156986 0.0025 1.5707963267948966 0 1.308997</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_torture_wood_10">
+      <static>true</static>
+      <pose>2.95875 9.156986 0.0025 1.5707963267948966 0 -4.45059</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_torture_wood_11">
+      <static>true</static>
+      <pose>2.939264 9.145736 0.0025 1.5707963267948966 0 -3.926991</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_torture_wood_12">
+      <static>true</static>
+      <pose>2.928014 9.12625 0.0025 1.5707963267948966 0 -3.403392</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_torture_wood_13">
+      <static>true</static>
+      <pose>2.928014 9.10375 0.0025 1.5707963267948966 0 -2.879793</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_torture_wood_14">
+      <static>true</static>
+      <pose>2.939264 9.084264 0.0025 1.5707963267948966 0 -2.356194</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_torture_wood_15">
+      <static>true</static>
+      <pose>2.95875 9.073014 0.0025 1.5707963267948966 0 -1.832596</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_torture_wood_16">
+      <static>true</static>
+      <pose>2.98125 9.073014 0.0025 1.5707963267948966 0 -1.308997</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_torture_wood_17">
+      <static>true</static>
+      <pose>3.000736 9.084264 0.0025 1.5707963267948966 0 -0.785398</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_torture_wood_18">
+      <static>true</static>
+      <pose>3.011986 9.10375 0.0025 1.5707963267948966 0 -0.261799</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.0025</radius><length>0.027294</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rfc_torture_wood_19"><static>true</static><pose>3.0 9.0 -0.0045 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><box><size>5.6 5.6 0.01</size></box></geometry>
+        <surface><friction><ode><mu>0.5</mu><mu2>0.5</mu2></ode></friction></surface></collision>
+      <visual name="v"><geometry><box><size>5.6 5.6 0.01</size></box></geometry><material><ambient>0.55 0.38 0.2 1</ambient><diffuse>0.55 0.38 0.2 1</diffuse></material></visual>
+    </link></model>
+  </world>
+</sdf>

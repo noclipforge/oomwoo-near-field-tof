@@ -1,0 +1,142 @@
+{
+ "arena": {
+  "x0": -19.0,
+  "x1": 19.0,
+  "y0": -19.0,
+  "y1": -11.0
+ },
+ "cells": [
+  {
+   "name": "rugtex_empty_5",
+   "cat": "empty 5 mm rug, bevel 1:4, 1.6 m top, approached from hard floor",
+   "group": "rugtex",
+   "kind": "climb",
+   "rects": [
+    {
+     "x": -14.2,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 1.6400000000000001,
+     "sy": 3.0,
+     "h": 0.005,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0,
+    15,
+    30
+   ],
+   "lats": [
+    -0.06,
+    0.06
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 5,
+   "expect": {
+    "outcome": "success",
+    "defn": "climb outcome: first of climb_stop / crossing_stop / stall / success; L3 report-only"
+   },
+   "floor_type": "plain_to_rug",
+   "cx": -15.0,
+   "cy": -15.0
+  },
+  {
+   "name": "rugtex_empty_8",
+   "cat": "empty 8 mm rug, bevel 1:4, 1.6 m top, approached from hard floor",
+   "group": "rugtex",
+   "kind": "climb",
+   "rects": [
+    {
+     "x": -8.2,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 1.6640000000000001,
+     "sy": 3.0,
+     "h": 0.008,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0,
+    15,
+    30
+   ],
+   "lats": [
+    -0.06,
+    0.06
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 8,
+   "expect": {
+    "outcome": "success",
+    "defn": "climb outcome: first of climb_stop / crossing_stop / stall / success; L3 report-only"
+   },
+   "floor_type": "plain_to_rug",
+   "cx": -9.0,
+   "cy": -15.0
+  },
+  {
+   "name": "rugtex_empty_10",
+   "cat": "empty 10 mm rug, bevel 1:5, 1.6 m top, approached from hard floor",
+   "group": "rugtex",
+   "kind": "climb",
+   "rects": [
+    {
+     "x": -2.2,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 1.7000000000000002,
+     "sy": 3.0,
+     "h": 0.01,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0,
+    15,
+    30
+   ],
+   "lats": [
+    -0.06,
+    0.06
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 10,
+   "expect": {
+    "outcome": "success",
+    "defn": "climb outcome: first of climb_stop / crossing_stop / stall / success; L3 report-only"
+   },
+   "floor_type": "plain_to_rug",
+   "cx": -3.0,
+   "cy": -15.0
+  }
+ ]
+}

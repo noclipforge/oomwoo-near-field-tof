@@ -1,0 +1,9 @@
+# Profile "final_noslope": final with slope adaptation OFF (everything else identical), loaded after near_field.yaml +
+# near_field_lowcpu.yaml (launch: profile:=final_noslope).  Slope offset learning can absorb a parked or slow obstacle,
+# so this variant leaves it off.  Must equal core.PROFILES['final_noslope'] (tests/test_core_profiles.py).
+near_field_node:
+  ros__parameters:
+    att_adapt: false
+    rough_adapt: true
+    rough_max: 0.010
+    health: false

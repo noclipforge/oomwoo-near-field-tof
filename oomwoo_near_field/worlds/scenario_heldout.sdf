@@ -1,0 +1,780 @@
+<?xml version="1.0"?>
+<sdf version="1.10">
+  <world name="default">
+    <scene>
+      <shadows>false</shadows>
+      <ambient>0.4 0.4 0.4 1</ambient>
+      <background>0.7 0.7 0.7 1</background>
+    </scene>
+    <physics type="ode">
+      <real_time_update_rate>1000</real_time_update_rate>
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1</real_time_factor>
+    </physics>
+    <plugin name="gz::sim::systems::Physics" filename="gz-sim-physics-system"/>
+    <plugin name="gz::sim::systems::UserCommands" filename="gz-sim-user-commands-system"/>
+    <plugin name="gz::sim::systems::SceneBroadcaster" filename="gz-sim-scene-broadcaster-system"/>
+    <plugin name="gz::sim::systems::Sensors" filename="gz-sim-sensors-system">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+    <plugin name="gz::sim::systems::Imu" filename="gz-sim-imu-system"/>
+    <plugin name="gz::sim::systems::Contact" filename="gz-sim-contact-system"/>
+    <gravity>0 0 -9.8</gravity>
+    <light type="directional" name="sun">
+      <cast_shadows>false</cast_shadows>
+      <pose>0 0 10 0 0 0</pose>
+      <diffuse>0.9 0.9 0.9 1</diffuse>
+      <direction>-0.3 0.2 -1</direction>
+    </light>
+    <model name="ground_plane">
+      <static>true</static>
+      <link name="link">
+        <collision name="collision">
+          <geometry><plane><normal>0 0 1</normal><size>60 60</size></plane></geometry>
+          <surface><friction><ode><mu>1.0</mu><mu2>1.0</mu2></ode></friction></surface>
+        </collision>
+        <visual name="visual">
+          <geometry><plane><normal>0 0 1</normal><size>60 60</size></plane></geometry>
+          <material><ambient>0.6 0.55 0.45 1</ambient><diffuse>0.6 0.55 0.45 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name="wall_n">
+      <static>true</static>
+      <pose>0.0 19.05 0.3 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>38.2 0.1 0.6</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>38.2 0.1 0.6</size></box></geometry>
+          <material><ambient>0.9 0.9 0.9 1</ambient><diffuse>0.9 0.9 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="wall_s">
+      <static>true</static>
+      <pose>0.0 -19.05 0.3 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>38.2 0.1 0.6</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>38.2 0.1 0.6</size></box></geometry>
+          <material><ambient>0.9 0.9 0.9 1</ambient><diffuse>0.9 0.9 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="wall_e">
+      <static>true</static>
+      <pose>19.05 0.0 0.3 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.1 38.0 0.6</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.1 38.0 0.6</size></box></geometry>
+          <material><ambient>0.9 0.9 0.9 1</ambient><diffuse>0.9 0.9 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="wall_w">
+      <static>true</static>
+      <pose>-19.05 0.0 0.3 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.1 38.0 0.6</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.1 38.0 0.6</size></box></geometry>
+          <material><ambient>0.9 0.9 0.9 1</ambient><diffuse>0.9 0.9 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="cord8_0">
+      <static>true</static>
+      <pose>-15.0 -15.0 0.0045 1.5707963267948966 0 0.29670597283903605</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.0045</radius><length>0.6</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.0045</radius><length>0.6</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="cord4_0">
+      <static>true</static>
+      <pose>-9.0 -15.0 0.0025 1.5707963267948966 0 0.29670597283903605</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.0025</radius><length>0.6</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.0025</radius><length>0.6</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="cord8_parallel_0">
+      <static>true</static>
+      <pose>-3.0 -15.0 0.0045 1.5707963267948966 0 1.3962634015954636</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.0045</radius><length>0.7</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.0045</radius><length>0.7</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="coil_0">
+      <static>true</static>
+      <pose>3.055 -15.0 0.006 1.5707963267948966 0 1.5707963267948966</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.006</radius><length>0.052095177560159876</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.006</radius><length>0.052095177560159876</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="coil_1">
+      <static>true</static>
+      <pose>3.03889087296526 -14.96110912703474 0.006 1.5707963267948966 0 2.356194490192345</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.006</radius><length>0.052095177560159876</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.006</radius><length>0.052095177560159876</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="coil_2">
+      <static>true</static>
+      <pose>3.0 -14.945 0.006 1.5707963267948966 0 3.141592653589793</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.006</radius><length>0.052095177560159876</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.006</radius><length>0.052095177560159876</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="coil_3">
+      <static>true</static>
+      <pose>2.96110912703474 -14.96110912703474 0.006 1.5707963267948966 0 3.9269908169872414</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.006</radius><length>0.052095177560159876</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.006</radius><length>0.052095177560159876</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="coil_4">
+      <static>true</static>
+      <pose>2.945 -15.0 0.006 1.5707963267948966 0 4.71238898038469</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.006</radius><length>0.052095177560159876</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.006</radius><length>0.052095177560159876</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="coil_5">
+      <static>true</static>
+      <pose>2.96110912703474 -15.03889087296526 0.006 1.5707963267948966 0 5.497787143782138</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.006</radius><length>0.052095177560159876</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.006</radius><length>0.052095177560159876</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="coil_6">
+      <static>true</static>
+      <pose>3.0 -15.055 0.006 1.5707963267948966 0 6.283185307179586</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.006</radius><length>0.052095177560159876</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.006</radius><length>0.052095177560159876</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="coil_7">
+      <static>true</static>
+      <pose>3.03889087296526 -15.03889087296526 0.006 1.5707963267948966 0 7.0685834705770345</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.006</radius><length>0.052095177560159876</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.006</radius><length>0.052095177560159876</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="ball_0"><static>true</static><pose>9.0 -15.0 0.03 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.03</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.03</radius></sphere></geometry><material><ambient>0.9 0.1 0.1 1</ambient><diffuse>0.9 0.1 0.1 1</diffuse></material></visual>
+    </link></model>
+    <model name="block_0">
+      <static>true</static>
+      <pose>15.0 -15.0 0.02 0 0 0.4363323129985824</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.04 0.06 0.04</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.04 0.06 0.04</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="lego_plate_0">
+      <static>true</static>
+      <pose>-15.0 -9.0 0.006 0 0 0.5235987755982988</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.06 0.1 0.012</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.06 0.1 0.012</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="blob_0"><static>true</static><pose>-9.0 -9.0 0.015 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><cylinder><radius>0.045</radius><length>0.03</length></cylinder></geometry></collision>
+      <visual name="v"><geometry><cylinder><radius>0.045</radius><length>0.03</length></cylinder></geometry><material><ambient>0.5 0.3 0.1 1</ambient><diffuse>0.5 0.3 0.1 1</diffuse></material></visual>
+    </link></model>
+    <model name="blob_1"><static>true</static><pose>-8.97 -8.98 0.012 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><cylinder><radius>0.03</radius><length>0.024</length></cylinder></geometry></collision>
+      <visual name="v"><geometry><cylinder><radius>0.03</radius><length>0.024</length></cylinder></geometry><material><ambient>0.5 0.3 0.1 1</ambient><diffuse>0.5 0.3 0.1 1</diffuse></material></visual>
+    </link></model>
+    <model name="blob_2"><static>true</static><pose>-9.03 -9.03 0.009 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><cylinder><radius>0.025</radius><length>0.018</length></cylinder></geometry></collision>
+      <visual name="v"><geometry><cylinder><radius>0.025</radius><length>0.018</length></cylinder></geometry><material><ambient>0.5 0.3 0.1 1</ambient><diffuse>0.5 0.3 0.1 1</diffuse></material></visual>
+    </link></model>
+    <model name="sock_flat_0">
+      <static>true</static>
+      <pose>-3.0 -9.0 0.006 0 0 0.4886921905584123</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.09 0.18 0.012</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.09 0.18 0.012</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="sock_0">
+      <static>true</static>
+      <pose>3.0 -9.0 0.015 0 0 -0.5235987755982988</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.08 0.17 0.03</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.08 0.17 0.03</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="shoe_a_0">
+      <static>true</static>
+      <pose>9.0 -9.0 0.025 0 0 1.9198621771937625</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.09 0.25 0.05</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.09 0.25 0.05</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="shoe_b_0">
+      <static>true</static>
+      <pose>15.0 -9.0 0.025 0 0 0.3490658503988659</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.09 0.25 0.05</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.09 0.25 0.05</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="ramp_15_0_r">
+      <static>true</static>
+      <pose>-14.85 -3.0 0 0 -0.04995839572194276 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.3003747659175118 0.8 0.015</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.3003747659175118 0.8 0.015</size></box></geometry>
+          <material><ambient>0.5 0.4 0.2 1</ambient><diffuse>0.5 0.4 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="ramp_15_0_p">
+      <static>true</static>
+      <pose>-14.45 -3.0 0.0075 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.5 0.8 0.015</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.5 0.8 0.015</size></box></geometry>
+          <material><ambient>0.5 0.4 0.2 1</ambient><diffuse>0.5 0.4 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="ramp_25_0_r">
+      <static>true</static>
+      <pose>-8.85 -3.0 0 0 -0.08314123188844123 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.30103986446980735 0.8 0.025</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.30103986446980735 0.8 0.025</size></box></geometry>
+          <material><ambient>0.5 0.4 0.2 1</ambient><diffuse>0.5 0.4 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="ramp_25_0_p">
+      <static>true</static>
+      <pose>-8.45 -3.0 0.0125 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.5 0.8 0.025</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.5 0.8 0.025</size></box></geometry>
+          <material><ambient>0.5 0.4 0.2 1</ambient><diffuse>0.5 0.4 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="door_threshold_0">
+      <static>true</static>
+      <pose>-3.0 -2.15 0.25 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.12 0.8 0.5</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.12 0.8 0.5</size></box></geometry>
+          <material><ambient>0.9 0.9 0.9 1</ambient><diffuse>0.9 0.9 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="door_threshold_1">
+      <static>true</static>
+      <pose>-3.0 -3.85 0.25 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.12 0.8 0.5</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.12 0.8 0.5</size></box></geometry>
+          <material><ambient>0.9 0.9 0.9 1</ambient><diffuse>0.9 0.9 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="door_threshold_2">
+      <static>true</static>
+      <pose>-3.0 -3.0 0.01 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.04 0.9 0.02</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.04 0.9 0.02</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="pair_0">
+      <static>true</static>
+      <pose>3.0 -3.12 0.02 0 0 0.17453292519943295</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.05 0.05 0.04</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.05 0.05 0.04</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="pair_1">
+      <static>true</static>
+      <pose>3.08 -2.88 0.015 0 0 -0.3490658503988659</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.08 0.18 0.03</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.08 0.18 0.03</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="wall_adjacent_0">
+      <static>true</static>
+      <pose>9.22 -3.0 0.2 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.1 1.6 0.4</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.1 1.6 0.4</size></box></geometry>
+          <material><ambient>0.9 0.9 0.9 1</ambient><diffuse>0.9 0.9 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="wall_adjacent_1">
+      <static>true</static>
+      <pose>9.0 -3.0 0.025 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.09 0.25 0.05</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.09 0.25 0.05</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="legs_0"><static>true</static><pose>14.75 -3.25 0.225 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><cylinder><radius>0.03</radius><length>0.45</length></cylinder></geometry></collision>
+      <visual name="v"><geometry><cylinder><radius>0.03</radius><length>0.45</length></cylinder></geometry><material><ambient>0.5 0.3 0.1 1</ambient><diffuse>0.5 0.3 0.1 1</diffuse></material></visual>
+    </link></model>
+    <model name="legs_1"><static>true</static><pose>14.75 -2.75 0.225 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><cylinder><radius>0.03</radius><length>0.45</length></cylinder></geometry></collision>
+      <visual name="v"><geometry><cylinder><radius>0.03</radius><length>0.45</length></cylinder></geometry><material><ambient>0.5 0.3 0.1 1</ambient><diffuse>0.5 0.3 0.1 1</diffuse></material></visual>
+    </link></model>
+    <model name="legs_2"><static>true</static><pose>15.25 -3.25 0.225 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><cylinder><radius>0.03</radius><length>0.45</length></cylinder></geometry></collision>
+      <visual name="v"><geometry><cylinder><radius>0.03</radius><length>0.45</length></cylinder></geometry><material><ambient>0.5 0.3 0.1 1</ambient><diffuse>0.5 0.3 0.1 1</diffuse></material></visual>
+    </link></model>
+    <model name="legs_3"><static>true</static><pose>15.25 -2.75 0.225 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><cylinder><radius>0.03</radius><length>0.45</length></cylinder></geometry></collision>
+      <visual name="v"><geometry><cylinder><radius>0.03</radius><length>0.45</length></cylinder></geometry><material><ambient>0.5 0.3 0.1 1</ambient><diffuse>0.5 0.3 0.1 1</diffuse></material></visual>
+    </link></model>
+    <model name="carpet_thin_edge_0">
+      <static>true</static>
+      <pose>-14.1 3.0 0.0035 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.4 2.4 0.007</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.4 2.4 0.007</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="carpet_thin_sock_0">
+      <static>true</static>
+      <pose>-9.0 3.0 0.0035 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>5.0 5.0 0.007</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>5.0 5.0 0.007</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="carpet_thin_sock_1">
+      <static>true</static>
+      <pose>-9.0 3.0 0.022 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.08 0.2 0.03</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.08 0.2 0.03</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="carpet_thin_cord_0">
+      <static>true</static>
+      <pose>-3.0 3.0 0.0035 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>5.0 5.0 0.007</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>5.0 5.0 0.007</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="carpet_thin_cord_1">
+      <static>true</static>
+      <pose>-3.0 3.0 0.011 1.5707963267948966 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.004</radius><length>0.6</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.004</radius><length>0.6</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="carpet_normal_edge_0">
+      <static>true</static>
+      <pose>3.9 3.0 0.006 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.4 2.4 0.012</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.4 2.4 0.012</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="carpet_normal_sock_0">
+      <static>true</static>
+      <pose>9.0 3.0 0.006 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>5.0 5.0 0.012</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>5.0 5.0 0.012</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="carpet_normal_sock_1">
+      <static>true</static>
+      <pose>9.0 3.0 0.027 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.08 0.2 0.03</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.08 0.2 0.03</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="carpet_normal_cord_0">
+      <static>true</static>
+      <pose>15.0 3.0 0.006 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>5.0 5.0 0.012</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>5.0 5.0 0.012</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="carpet_normal_cord_1">
+      <static>true</static>
+      <pose>15.0 3.0 0.016 1.5707963267948966 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.004</radius><length>0.6</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.004</radius><length>0.6</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="carpet_thick_edge_0">
+      <static>true</static>
+      <pose>-14.1 9.0 0.008 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.4 2.4 0.016</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.4 2.4 0.016</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="carpet_thick_sock_0">
+      <static>true</static>
+      <pose>-9.0 9.0 0.008 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>5.0 5.0 0.016</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>5.0 5.0 0.016</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="carpet_thick_sock_1">
+      <static>true</static>
+      <pose>-9.0 9.0 0.031 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.08 0.2 0.03</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.08 0.2 0.03</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="carpet_thick_cord_0">
+      <static>true</static>
+      <pose>-3.0 9.0 0.008 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>5.0 5.0 0.016</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>5.0 5.0 0.016</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="carpet_thick_cord_1">
+      <static>true</static>
+      <pose>-3.0 9.0 0.02 1.5707963267948966 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.004</radius><length>0.6</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.004</radius><length>0.6</length></cylinder></geometry>
+          <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="tile_grout_0">
+      <static>true</static>
+      <pose>1.8 8.4 0.001 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.447 0.447 0.002</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.447 0.447 0.002</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="tile_grout_1">
+      <static>true</static>
+      <pose>1.8 8.85 0.001 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.447 0.447 0.002</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.447 0.447 0.002</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="tile_grout_2">
+      <static>true</static>
+      <pose>1.8 9.3 0.001 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.447 0.447 0.002</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.447 0.447 0.002</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="tile_grout_3">
+      <static>true</static>
+      <pose>1.8 9.75 0.001 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.447 0.447 0.002</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.447 0.447 0.002</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="tile_grout_4">
+      <static>true</static>
+      <pose>2.25 8.4 0.001 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.447 0.447 0.002</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.447 0.447 0.002</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="tile_grout_5">
+      <static>true</static>
+      <pose>2.25 8.85 0.001 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.447 0.447 0.002</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.447 0.447 0.002</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="tile_grout_6">
+      <static>true</static>
+      <pose>2.25 9.3 0.001 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.447 0.447 0.002</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.447 0.447 0.002</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="tile_grout_7">
+      <static>true</static>
+      <pose>2.25 9.75 0.001 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.447 0.447 0.002</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.447 0.447 0.002</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="tile_grout_8">
+      <static>true</static>
+      <pose>2.7 8.4 0.001 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.447 0.447 0.002</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.447 0.447 0.002</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="tile_grout_9">
+      <static>true</static>
+      <pose>2.7 8.85 0.001 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.447 0.447 0.002</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.447 0.447 0.002</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="tile_grout_10">
+      <static>true</static>
+      <pose>2.7 9.3 0.001 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.447 0.447 0.002</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.447 0.447 0.002</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="tile_grout_11">
+      <static>true</static>
+      <pose>2.7 9.75 0.001 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.447 0.447 0.002</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.447 0.447 0.002</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="tile_grout_12">
+      <static>true</static>
+      <pose>3.1500000000000004 8.4 0.001 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.447 0.447 0.002</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.447 0.447 0.002</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="tile_grout_13">
+      <static>true</static>
+      <pose>3.1500000000000004 8.85 0.001 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.447 0.447 0.002</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.447 0.447 0.002</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="tile_grout_14">
+      <static>true</static>
+      <pose>3.1500000000000004 9.3 0.001 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.447 0.447 0.002</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.447 0.447 0.002</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="tile_grout_15">
+      <static>true</static>
+      <pose>3.1500000000000004 9.75 0.001 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.447 0.447 0.002</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.447 0.447 0.002</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="tile_grout_16">
+      <static>true</static>
+      <pose>3.6 8.4 0.001 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.447 0.447 0.002</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.447 0.447 0.002</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="tile_grout_17">
+      <static>true</static>
+      <pose>3.6 8.85 0.001 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.447 0.447 0.002</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.447 0.447 0.002</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="tile_grout_18">
+      <static>true</static>
+      <pose>3.6 9.3 0.001 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.447 0.447 0.002</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.447 0.447 0.002</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="tile_grout_19">
+      <static>true</static>
+      <pose>3.6 9.75 0.001 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.447 0.447 0.002</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.447 0.447 0.002</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="tile_grout_20">
+      <static>true</static>
+      <pose>4.05 8.4 0.001 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.447 0.447 0.002</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.447 0.447 0.002</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="tile_grout_21">
+      <static>true</static>
+      <pose>4.05 8.85 0.001 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.447 0.447 0.002</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.447 0.447 0.002</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="tile_grout_22">
+      <static>true</static>
+      <pose>4.05 9.3 0.001 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.447 0.447 0.002</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.447 0.447 0.002</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="tile_grout_23">
+      <static>true</static>
+      <pose>4.05 9.75 0.001 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.447 0.447 0.002</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.447 0.447 0.002</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="tile_grout_24">
+      <static>true</static>
+      <pose>4.5 8.4 0.001 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.447 0.447 0.002</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.447 0.447 0.002</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="tile_grout_25">
+      <static>true</static>
+      <pose>4.5 8.85 0.001 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.447 0.447 0.002</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.447 0.447 0.002</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="tile_grout_26">
+      <static>true</static>
+      <pose>4.5 9.3 0.001 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.447 0.447 0.002</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.447 0.447 0.002</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="tile_grout_27">
+      <static>true</static>
+      <pose>4.5 9.75 0.001 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.447 0.447 0.002</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.447 0.447 0.002</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="slope_0.7_0"><static>true</static><pose>9.0 9.0 0.011653737986653152 0 -0.012217304763960306 0</pose><link name="link">
+      <collision name="c"><geometry><box><size>6.000447815457908 3.0 0.05</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>6.000447815457908 3.0 0.05</size></box></geometry><material><ambient>0.6 0.55 0.45 1</ambient><diffuse>0.6 0.55 0.45 1</diffuse></material></visual>
+    </link></model>
+    <model name="slope_0.7_1">
+      <static>true</static>
+      <pose>9.0 9.0 0.05165373798665315 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.08 0.2 0.03</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.08 0.2 0.03</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="slope_1.5_0"><static>true</static><pose>15.0 9.0 0.05355776470756079 0 -0.026179938779914945 0</pose><link name="link">
+      <collision name="c"><geometry><box><size>6.002056754945207 3.0 0.05</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>6.002056754945207 3.0 0.05</size></box></geometry><material><ambient>0.6 0.55 0.45 1</ambient><diffuse>0.6 0.55 0.45 1</diffuse></material></visual>
+    </link></model>
+    <model name="slope_1.5_1">
+      <static>true</static>
+      <pose>15.0 9.0 0.09355776470756079 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.08 0.2 0.03</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.08 0.2 0.03</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="slope_gradient_0"><static>true</static><pose>-15.0 15.0 0.05355776470756079 0 -0.026179938779914945 0</pose><link name="link">
+      <collision name="c"><geometry><box><size>6.002056754945207 3.0 0.05</size></box></geometry></collision>
+      <visual name="v"><geometry><box><size>6.002056754945207 3.0 0.05</size></box></geometry><material><ambient>0.6 0.55 0.45 1</ambient><diffuse>0.6 0.55 0.45 1</diffuse></material></visual>
+    </link></model>
+  </world>
+</sdf>

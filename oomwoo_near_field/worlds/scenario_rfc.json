@@ -1,0 +1,1478 @@
+{
+ "arena": {
+  "x0": -19.0,
+  "x1": 19.0,
+  "y0": -19.0,
+  "y1": 13.0
+ },
+ "cells": [
+  {
+   "name": "rfc_shoe_flat_280",
+   "cat": "shoe 280x100x80 mm, long axis across the path",
+   "group": "rfc",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -15.0,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 0.1,
+     "sy": 0.28,
+     "h": 0.08,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0,
+    30
+   ],
+   "lats": [
+    -0.08,
+    0.08
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rfc": [
+    "R-shoes"
+   ],
+   "vw": "shoes",
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain",
+   "below_envelope": false,
+   "cx": -15.0,
+   "cy": -15.0
+  },
+  {
+   "name": "rfc_shoe_yawed_200",
+   "cat": "small shoe 200x80x55 mm, yawed 50 deg",
+   "group": "rfc",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -9.0,
+     "y": -15.0,
+     "yaw": 0.872665,
+     "sx": 0.08,
+     "sy": 0.2,
+     "h": 0.055,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0,
+    30
+   ],
+   "lats": [
+    -0.08,
+    0.08
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rfc": [
+    "R-shoes"
+   ],
+   "vw": "shoes",
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain",
+   "below_envelope": false,
+   "cx": -9.0,
+   "cy": -15.0
+  },
+  {
+   "name": "rfc_shoe_side_280",
+   "cat": "sneaker lying on its side (280x90x100 mm), yawed -15 deg",
+   "group": "rfc",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -3.0,
+     "y": -15.0,
+     "yaw": -0.261799,
+     "sx": 0.09,
+     "sy": 0.28,
+     "h": 0.1,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0,
+    30
+   ],
+   "lats": [
+    -0.08,
+    0.08
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rfc": [
+    "R-shoes"
+   ],
+   "vw": "shoes",
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain",
+   "below_envelope": false,
+   "cx": -3.0,
+   "cy": -15.0
+  },
+  {
+   "name": "rfc_shoe_slipper_250",
+   "cat": "low slipper 250x100x35 mm, yawed 20 deg",
+   "group": "rfc",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 3.0,
+     "y": -15.0,
+     "yaw": 0.349066,
+     "sx": 0.1,
+     "sy": 0.25,
+     "h": 0.035,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0,
+    30
+   ],
+   "lats": [
+    -0.08,
+    0.08
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rfc": [
+    "R-shoes"
+   ],
+   "vw": "shoes",
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain",
+   "below_envelope": false,
+   "cx": 3.0,
+   "cy": -15.0
+  },
+  {
+   "name": "rfc_pw_dark_30",
+   "cat": "pet-waste proxy, dark, about 30 mm wide, 15 mm high (spherical caps)",
+   "group": "rfc",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 9.0,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 0.03,
+     "sy": 0.03,
+     "h": 0.015,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0,
+    30
+   ],
+   "lats": [
+    -0.08,
+    0.08
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal",
+    "dark_obj_50"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "reflect": "dark",
+   "rfc": [
+    "R-petwaste"
+   ],
+   "vw": "pet waste",
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain",
+   "below_envelope": false,
+   "cx": 9.0,
+   "cy": -15.0
+  },
+  {
+   "name": "rfc_pw_dark_55",
+   "cat": "pet-waste proxy, dark, about 55 mm wide, 22 mm high (spherical caps)",
+   "group": "rfc",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 15.0,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 0.05995,
+     "sy": 0.044,
+     "h": 0.022,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0,
+    30
+   ],
+   "lats": [
+    -0.08,
+    0.08
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal",
+    "dark_obj_50"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "reflect": "dark",
+   "rfc": [
+    "R-petwaste"
+   ],
+   "vw": "pet waste",
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain",
+   "below_envelope": false,
+   "cx": 15.0,
+   "cy": -15.0
+  },
+  {
+   "name": "rfc_pw_dark_80",
+   "cat": "pet-waste proxy, dark, about 80 mm wide, 30 mm high (spherical caps)",
+   "group": "rfc",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -15.0,
+     "y": -9.0,
+     "yaw": 0.0,
+     "sx": 0.0852,
+     "sy": 0.0612,
+     "h": 0.03,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0,
+    30
+   ],
+   "lats": [
+    -0.08,
+    0.08
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal",
+    "dark_obj_50"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "reflect": "dark",
+   "rfc": [
+    "R-petwaste"
+   ],
+   "vw": "pet waste",
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain",
+   "below_envelope": false,
+   "cx": -15.0,
+   "cy": -9.0
+  },
+  {
+   "name": "rfc_pw_light_30",
+   "cat": "pet-waste proxy, light, about 30 mm wide, 15 mm high (spherical caps)",
+   "group": "rfc",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -9.0,
+     "y": -9.0,
+     "yaw": 0.0,
+     "sx": 0.03,
+     "sy": 0.03,
+     "h": 0.015,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0,
+    30
+   ],
+   "lats": [
+    -0.08,
+    0.08
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "reflect": "light",
+   "rfc": [
+    "R-petwaste"
+   ],
+   "vw": "pet waste",
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain",
+   "below_envelope": false,
+   "cx": -9.0,
+   "cy": -9.0
+  },
+  {
+   "name": "rfc_pw_light_55",
+   "cat": "pet-waste proxy, light, about 55 mm wide, 22 mm high (spherical caps)",
+   "group": "rfc",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -3.0,
+     "y": -9.0,
+     "yaw": 0.0,
+     "sx": 0.05995,
+     "sy": 0.044,
+     "h": 0.022,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0,
+    30
+   ],
+   "lats": [
+    -0.08,
+    0.08
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "reflect": "light",
+   "rfc": [
+    "R-petwaste"
+   ],
+   "vw": "pet waste",
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain",
+   "below_envelope": false,
+   "cx": -3.0,
+   "cy": -9.0
+  },
+  {
+   "name": "rfc_pw_light_80",
+   "cat": "pet-waste proxy, light, about 80 mm wide, 30 mm high (spherical caps)",
+   "group": "rfc",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 3.0,
+     "y": -9.0,
+     "yaw": 0.0,
+     "sx": 0.0852,
+     "sy": 0.0612,
+     "h": 0.03,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0,
+    30
+   ],
+   "lats": [
+    -0.08,
+    0.08
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "reflect": "light",
+   "rfc": [
+    "R-petwaste"
+   ],
+   "vw": "pet waste",
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain",
+   "below_envelope": false,
+   "cx": 3.0,
+   "cy": -9.0
+  },
+  {
+   "name": "rfc_torture",
+   "cat": "torture mix within one robot width: sock, 3-cord pile, toy (cube + ball), coin disc, cable loop",
+   "group": "rfc",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 8.94,
+     "y": -9.085,
+     "yaw": 0.261799,
+     "sx": 0.07,
+     "sy": 0.15,
+     "h": 0.025,
+     "role": "target"
+    },
+    {
+     "x": 9.07,
+     "y": -9.09,
+     "yaw": 0.0,
+     "sx": 0.098263,
+     "sy": 0.11,
+     "h": 0.018,
+     "role": "target"
+    },
+    {
+     "x": 9.03,
+     "y": -8.96,
+     "yaw": 0.0,
+     "sx": 0.045,
+     "sy": 0.045,
+     "h": 0.07,
+     "role": "target"
+    },
+    {
+     "x": 9.11,
+     "y": -8.95,
+     "yaw": 0.0,
+     "sx": 0.026,
+     "sy": 0.026,
+     "h": 0.002,
+     "role": "target"
+    },
+    {
+     "x": 8.97,
+     "y": -8.885,
+     "yaw": 0.0,
+     "sx": 0.095866,
+     "sy": 0.095866,
+     "h": 0.005,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0,
+    30
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rfc": [
+    "R-torture"
+   ],
+   "vw": "torture mix",
+   "torture": true,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain",
+   "below_envelope": false,
+   "cx": 9.0,
+   "cy": -9.0
+  },
+  {
+   "name": "rfc_rug_thin_item10",
+   "cat": "thin rug (5 mm pile) with a same-colour 80x80x10 mm plate on it",
+   "group": "rfc",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 15.0,
+     "y": -9.0,
+     "yaw": 0.0,
+     "sx": 0.08,
+     "sy": 0.08,
+     "h": 0.01,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0,
+    30
+   ],
+   "lats": [
+    -0.08,
+    0.08
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "pile_thin"
+   ],
+   "floor_z": 0.005,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "floor_type": "rug_thin",
+   "rfc": [
+    "R-rug"
+   ],
+   "vw": "rug item",
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "below_envelope": false,
+   "cx": 15.0,
+   "cy": -9.0
+  },
+  {
+   "name": "rfc_rug_normal_item20",
+   "cat": "normal rug (10 mm pile) with a same-colour 60x120x20 mm block on it",
+   "group": "rfc",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -15.0,
+     "y": -3.0,
+     "yaw": 0.174533,
+     "sx": 0.06,
+     "sy": 0.12,
+     "h": 0.02,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0,
+    30
+   ],
+   "lats": [
+    -0.08,
+    0.08
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "pile_normal"
+   ],
+   "floor_z": 0.01,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "floor_type": "rug_normal",
+   "rfc": [
+    "R-rug"
+   ],
+   "vw": "rug item",
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "below_envelope": false,
+   "cx": -15.0,
+   "cy": -3.0
+  },
+  {
+   "name": "rfc_rug_normal_empty",
+   "cat": "normal rug (10 mm pile), nothing on it (false-stop control)",
+   "group": "rfc",
+   "kind": "trap",
+   "rects": [
+    {
+     "x": -9.0,
+     "y": -3.0,
+     "yaw": 0,
+     "sx": 4.0,
+     "sy": 1.0,
+     "h": 0.0,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0
+   ],
+   "lats": [
+    0.0
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "pile_normal"
+   ],
+   "floor_z": 0.01,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "floor_type": "rug_normal",
+   "rfc": [
+    "R-rug"
+   ],
+   "vw": null,
+   "expect": {
+    "outcome": "no_stop",
+    "defn": "outcome definition (trap): any stop or contact is a false stop"
+   },
+   "below_envelope": false,
+   "cx": -9.0,
+   "cy": -3.0
+  },
+  {
+   "name": "rfc_th20_square",
+   "cat": "20 mm door threshold, square edges (climb-limited, report separately)",
+   "group": "rfc",
+   "kind": "climb",
+   "rects": [
+    {
+     "x": -3.0,
+     "y": -3.0,
+     "yaw": 0.0,
+     "sx": 0.04,
+     "sy": 0.9,
+     "h": 0.02,
+     "role": "target"
+    },
+    {
+     "x": -3.0,
+     "y": -2.15,
+     "yaw": 0,
+     "sx": 0.12,
+     "sy": 0.8,
+     "h": 0.5,
+     "role": "ignore"
+    },
+    {
+     "x": -3.0,
+     "y": -3.85,
+     "yaw": 0,
+     "sx": 0.12,
+     "sy": 0.8,
+     "h": 0.5,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0
+   ],
+   "lats": [
+    0.0,
+    0.08
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "climb_limited": true,
+   "rfc": [
+    "R-threshold"
+   ],
+   "vw": null,
+   "expect": {
+    "outcome": "stall",
+    "defn": "outcome definition (climbs): first of climb_stop / crossing_stop / stall / success; report-only; stall is the expected PHYSICAL outcome (> 10.35 mm geometric limit): report separately"
+   },
+   "floor_type": "plain",
+   "below_envelope": false,
+   "cx": -3.0,
+   "cy": -3.0
+  },
+  {
+   "name": "rfc_th20_bevel_1_4",
+   "cat": "20 mm door threshold, bevelled 1:4 (climb-limited, report separately)",
+   "group": "rfc",
+   "kind": "climb",
+   "rects": [
+    {
+     "x": 3.0,
+     "y": -3.0,
+     "yaw": 0.0,
+     "sx": 0.2,
+     "sy": 0.9,
+     "h": 0.02,
+     "role": "target"
+    },
+    {
+     "x": 3.0,
+     "y": -2.15,
+     "yaw": 0,
+     "sx": 0.12,
+     "sy": 0.8,
+     "h": 0.5,
+     "role": "ignore"
+    },
+    {
+     "x": 3.0,
+     "y": -3.85,
+     "yaw": 0,
+     "sx": 0.12,
+     "sy": 0.8,
+     "h": 0.5,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0
+   ],
+   "lats": [
+    0.0,
+    0.08
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "climb_limited": true,
+   "rfc": [
+    "R-threshold"
+   ],
+   "vw": null,
+   "expect": {
+    "outcome": "stall",
+    "defn": "outcome definition (climbs): first of climb_stop / crossing_stop / stall / success; report-only; stall is the expected PHYSICAL outcome (> 10.35 mm geometric limit): report separately"
+   },
+   "floor_type": "plain",
+   "below_envelope": false,
+   "cx": 3.0,
+   "cy": -3.0
+  },
+  {
+   "name": "rfc_ribbon_across",
+   "cat": "flat ribbon cable 3x12 mm, 0.6 m long, laid straight (across)",
+   "group": "rfc",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 9.0,
+     "y": -3.0,
+     "yaw": 0.0,
+     "sx": 0.012,
+     "sy": 0.6,
+     "h": 0.003,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0,
+    30
+   ],
+   "lats": [
+    -0.08,
+    0.08
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rfc": [
+    "R-flatcable"
+   ],
+   "vw": "cords/cables",
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain",
+   "below_envelope": true,
+   "cx": 9.0,
+   "cy": -3.0
+  },
+  {
+   "name": "rfc_ribbon_diag40",
+   "cat": "flat ribbon cable 3x12 mm, 0.6 m long, laid straight (diag40)",
+   "group": "rfc",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 15.0,
+     "y": -3.0,
+     "yaw": 0.698132,
+     "sx": 0.012,
+     "sy": 0.6,
+     "h": 0.003,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0,
+    30
+   ],
+   "lats": [
+    -0.08,
+    0.08
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rfc": [
+    "R-flatcable"
+   ],
+   "vw": "cords/cables",
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain",
+   "below_envelope": true,
+   "cx": 15.0,
+   "cy": -3.0
+  },
+  {
+   "name": "rfc_hl_02",
+   "cat": "height ladder: 60x60 mm block, 2 mm high",
+   "group": "rfc",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -15.0,
+     "y": 3.0,
+     "yaw": 0.0,
+     "sx": 0.06,
+     "sy": 0.06,
+     "h": 0.002,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0,
+    30
+   ],
+   "lats": [
+    -0.08,
+    0.08
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "ladder_mm": 2,
+   "rfc": [
+    "R-heightladder"
+   ],
+   "vw": null,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain",
+   "below_envelope": true,
+   "cx": -15.0,
+   "cy": 3.0
+  },
+  {
+   "name": "rfc_hl_05",
+   "cat": "height ladder: 60x60 mm block, 5 mm high",
+   "group": "rfc",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -9.0,
+     "y": 3.0,
+     "yaw": 0.0,
+     "sx": 0.06,
+     "sy": 0.06,
+     "h": 0.005,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0,
+    30
+   ],
+   "lats": [
+    -0.08,
+    0.08
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "ladder_mm": 5,
+   "rfc": [
+    "R-heightladder"
+   ],
+   "vw": null,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain",
+   "below_envelope": true,
+   "cx": -9.0,
+   "cy": 3.0
+  },
+  {
+   "name": "rfc_hl_10",
+   "cat": "height ladder: 60x60 mm block, 10 mm high",
+   "group": "rfc",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -3.0,
+     "y": 3.0,
+     "yaw": 0.0,
+     "sx": 0.06,
+     "sy": 0.06,
+     "h": 0.01,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0,
+    30
+   ],
+   "lats": [
+    -0.08,
+    0.08
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "ladder_mm": 10,
+   "rfc": [
+    "R-heightladder"
+   ],
+   "vw": null,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain",
+   "below_envelope": false,
+   "cx": -3.0,
+   "cy": 3.0
+  },
+  {
+   "name": "rfc_hl_20",
+   "cat": "height ladder: 60x60 mm block, 20 mm high",
+   "group": "rfc",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 3.0,
+     "y": 3.0,
+     "yaw": 0.0,
+     "sx": 0.06,
+     "sy": 0.06,
+     "h": 0.02,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0,
+    30
+   ],
+   "lats": [
+    -0.08,
+    0.08
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "ladder_mm": 20,
+   "rfc": [
+    "R-heightladder"
+   ],
+   "vw": null,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain",
+   "below_envelope": false,
+   "cx": 3.0,
+   "cy": 3.0
+  },
+  {
+   "name": "rfc_hl_40",
+   "cat": "height ladder: 60x60 mm block, 40 mm high",
+   "group": "rfc",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 9.0,
+     "y": 3.0,
+     "yaw": 0.0,
+     "sx": 0.06,
+     "sy": 0.06,
+     "h": 0.04,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0,
+    30
+   ],
+   "lats": [
+    -0.08,
+    0.08
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "ladder_mm": 40,
+   "rfc": [
+    "R-heightladder"
+   ],
+   "vw": null,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain",
+   "below_envelope": false,
+   "cx": 9.0,
+   "cy": 3.0
+  },
+  {
+   "name": "rfc_shoe_flat_280_wood",
+   "cat": "shoe 280x100x80 mm, long axis across the path on a polished wood floor patch",
+   "group": "rfc",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 15.0,
+     "y": 3.0,
+     "yaw": 0.0,
+     "sx": 0.1,
+     "sy": 0.28,
+     "h": 0.08,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0,
+    30
+   ],
+   "lats": [
+    -0.08,
+    0.08
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal",
+    "glossy_floor"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rfc": [
+    "R-shoes",
+    "R-floors"
+   ],
+   "vw": "shoes",
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "wood_polished",
+   "below_envelope": false,
+   "twin_of": "rfc_shoe_flat_280",
+   "cx": 15.0,
+   "cy": 3.0
+  },
+  {
+   "name": "rfc_pw_dark_55_wood",
+   "cat": "pet-waste proxy, dark, about 55 mm wide, 22 mm high (spherical caps) on a polished wood floor patch",
+   "group": "rfc",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -15.0,
+     "y": 9.0,
+     "yaw": 0.0,
+     "sx": 0.05995,
+     "sy": 0.044,
+     "h": 0.022,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0,
+    30
+   ],
+   "lats": [
+    -0.08,
+    0.08
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal",
+    "dark_obj_50",
+    "glossy_floor"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "reflect": "dark",
+   "rfc": [
+    "R-petwaste",
+    "R-floors"
+   ],
+   "vw": "pet waste",
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "wood_polished",
+   "below_envelope": false,
+   "twin_of": "rfc_pw_dark_55",
+   "cx": -15.0,
+   "cy": 9.0
+  },
+  {
+   "name": "rfc_pw_light_55_wood",
+   "cat": "pet-waste proxy, light, about 55 mm wide, 22 mm high (spherical caps) on a polished wood floor patch",
+   "group": "rfc",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -9.0,
+     "y": 9.0,
+     "yaw": 0.0,
+     "sx": 0.05995,
+     "sy": 0.044,
+     "h": 0.022,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0,
+    30
+   ],
+   "lats": [
+    -0.08,
+    0.08
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal",
+    "glossy_floor"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "reflect": "light",
+   "rfc": [
+    "R-petwaste",
+    "R-floors"
+   ],
+   "vw": "pet waste",
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "wood_polished",
+   "below_envelope": false,
+   "twin_of": "rfc_pw_light_55",
+   "cx": -9.0,
+   "cy": 9.0
+  },
+  {
+   "name": "rfc_ribbon_across_wood",
+   "cat": "flat ribbon cable 3x12 mm, 0.6 m long, laid straight (across) on a polished wood floor patch",
+   "group": "rfc",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -3.0,
+     "y": 9.0,
+     "yaw": 0.0,
+     "sx": 0.012,
+     "sy": 0.6,
+     "h": 0.003,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0,
+    30
+   ],
+   "lats": [
+    -0.08,
+    0.08
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal",
+    "glossy_floor"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rfc": [
+    "R-flatcable",
+    "R-floors"
+   ],
+   "vw": "cords/cables",
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "wood_polished",
+   "below_envelope": true,
+   "twin_of": "rfc_ribbon_across",
+   "cx": -3.0,
+   "cy": 9.0
+  },
+  {
+   "name": "rfc_torture_wood",
+   "cat": "torture mix within one robot width: sock, 3-cord pile, toy (cube + ball), coin disc, cable loop on a polished wood floor patch",
+   "group": "rfc",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 2.94,
+     "y": 8.915,
+     "yaw": 0.261799,
+     "sx": 0.07,
+     "sy": 0.15,
+     "h": 0.025,
+     "role": "target"
+    },
+    {
+     "x": 3.07,
+     "y": 8.91,
+     "yaw": 0.0,
+     "sx": 0.098263,
+     "sy": 0.11,
+     "h": 0.018,
+     "role": "target"
+    },
+    {
+     "x": 3.03,
+     "y": 9.04,
+     "yaw": 0.0,
+     "sx": 0.045,
+     "sy": 0.045,
+     "h": 0.07,
+     "role": "target"
+    },
+    {
+     "x": 3.11,
+     "y": 9.05,
+     "yaw": 0.0,
+     "sx": 0.026,
+     "sy": 0.026,
+     "h": 0.002,
+     "role": "target"
+    },
+    {
+     "x": 2.97,
+     "y": 9.115,
+     "yaw": 0.0,
+     "sx": 0.095866,
+     "sy": 0.095866,
+     "h": 0.005,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0,
+    30
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal",
+    "glossy_floor"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rfc": [
+    "R-torture",
+    "R-floors"
+   ],
+   "vw": "torture mix",
+   "torture": true,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "wood_polished",
+   "below_envelope": false,
+   "twin_of": "rfc_torture",
+   "cx": 3.0,
+   "cy": 9.0
+  }
+ ],
+ "declared_not_modelled": [
+  {
+   "item": "cliff / edge in frame (RFC)",
+   "decision": "declared a cliff-sensor job, no cell",
+   "why": "a forward near-field ToF looks at obstacles above the floor; a floor drop is a negative obstacle for the cliff sensors the hardware has. The scorer has no fall outcome, the sim would tip the robot over a drop, and a report-only cell would give a number that nobody can act on."
+  },
+  {
+   "item": "colour / pattern rugs, normal light vs darkness",
+   "decision": "camera / lighting matter, geometry only here",
+   "why": "the ToF model has no colour or lighting model; dark / glossy conditions (dark_obj_50, glossy_floor) are the stand-in."
+  }
+ ]
+}

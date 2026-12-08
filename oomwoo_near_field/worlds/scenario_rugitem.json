@@ -1,0 +1,982 @@
+{
+ "arena": {
+  "x0": -19.0,
+  "x1": 19.0,
+  "y0": -19.0,
+  "y1": 1.0
+ },
+ "cells": [
+  {
+   "name": "rugitem_sock_5",
+   "cat": "sock on a 5 mm rug, 0.35 m past the bevelled (1:4) edge, approached from hard floor",
+   "group": "rugitem",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -15.0,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 0.07,
+     "sy": 0.15,
+     "h": 0.03,
+     "role": "target"
+    },
+    {
+     "x": -14.6,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 1.54,
+     "sy": 2.4,
+     "h": 0.005,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 5,
+   "item": "sock",
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_to_rug",
+   "below_envelope": false,
+   "cx": -15.0,
+   "cy": -15.0
+  },
+  {
+   "name": "rugitem_block20_5",
+   "cat": "block20 on a 5 mm rug, 0.35 m past the bevelled (1:4) edge, approached from hard floor",
+   "group": "rugitem",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -9.0,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 0.06,
+     "sy": 0.06,
+     "h": 0.025,
+     "role": "target"
+    },
+    {
+     "x": -8.6,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 1.54,
+     "sy": 2.4,
+     "h": 0.005,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 5,
+   "item": "block20",
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_to_rug",
+   "below_envelope": false,
+   "cx": -9.0,
+   "cy": -15.0
+  },
+  {
+   "name": "rugitem_pw55_5",
+   "cat": "pw55 on a 5 mm rug, 0.35 m past the bevelled (1:4) edge, approached from hard floor",
+   "group": "rugitem",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -3.0,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 0.05995,
+     "sy": 0.044,
+     "h": 0.027,
+     "role": "target"
+    },
+    {
+     "x": -2.6,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 1.54,
+     "sy": 2.4,
+     "h": 0.005,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 5,
+   "item": "pw55",
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_to_rug",
+   "below_envelope": false,
+   "cx": -3.0,
+   "cy": -15.0
+  },
+  {
+   "name": "rugitem_cord8_5",
+   "cat": "cord8 on a 5 mm rug, 0.35 m past the bevelled (1:4) edge, approached from hard floor",
+   "group": "rugitem",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 3.0,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 0.008,
+     "sy": 0.6,
+     "h": 0.013,
+     "role": "target"
+    },
+    {
+     "x": 3.4,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 1.54,
+     "sy": 2.4,
+     "h": 0.005,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 5,
+   "item": "cord8",
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_to_rug",
+   "below_envelope": false,
+   "cx": 3.0,
+   "cy": -15.0
+  },
+  {
+   "name": "rugitem_sock_8",
+   "cat": "sock on a 8 mm rug, 0.35 m past the bevelled (1:4) edge, approached from hard floor",
+   "group": "rugitem",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 9.0,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 0.07,
+     "sy": 0.15,
+     "h": 0.033,
+     "role": "target"
+    },
+    {
+     "x": 9.4,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 1.564,
+     "sy": 2.4,
+     "h": 0.008,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 8,
+   "item": "sock",
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_to_rug",
+   "below_envelope": false,
+   "cx": 9.0,
+   "cy": -15.0
+  },
+  {
+   "name": "rugitem_block20_8",
+   "cat": "block20 on a 8 mm rug, 0.35 m past the bevelled (1:4) edge, approached from hard floor",
+   "group": "rugitem",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 15.0,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 0.06,
+     "sy": 0.06,
+     "h": 0.028,
+     "role": "target"
+    },
+    {
+     "x": 15.4,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 1.564,
+     "sy": 2.4,
+     "h": 0.008,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 8,
+   "item": "block20",
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_to_rug",
+   "below_envelope": false,
+   "cx": 15.0,
+   "cy": -15.0
+  },
+  {
+   "name": "rugitem_pw55_8",
+   "cat": "pw55 on a 8 mm rug, 0.35 m past the bevelled (1:4) edge, approached from hard floor",
+   "group": "rugitem",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -15.0,
+     "y": -9.0,
+     "yaw": 0.0,
+     "sx": 0.05995,
+     "sy": 0.044,
+     "h": 0.03,
+     "role": "target"
+    },
+    {
+     "x": -14.6,
+     "y": -9.0,
+     "yaw": 0.0,
+     "sx": 1.564,
+     "sy": 2.4,
+     "h": 0.008,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 8,
+   "item": "pw55",
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_to_rug",
+   "below_envelope": false,
+   "cx": -15.0,
+   "cy": -9.0
+  },
+  {
+   "name": "rugitem_cord8_8",
+   "cat": "cord8 on a 8 mm rug, 0.35 m past the bevelled (1:4) edge, approached from hard floor",
+   "group": "rugitem",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -9.0,
+     "y": -9.0,
+     "yaw": 0.0,
+     "sx": 0.008,
+     "sy": 0.6,
+     "h": 0.016,
+     "role": "target"
+    },
+    {
+     "x": -8.6,
+     "y": -9.0,
+     "yaw": 0.0,
+     "sx": 1.564,
+     "sy": 2.4,
+     "h": 0.008,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 8,
+   "item": "cord8",
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_to_rug",
+   "below_envelope": false,
+   "cx": -9.0,
+   "cy": -9.0
+  },
+  {
+   "name": "rugitem_sock_10",
+   "cat": "sock on a 10 mm rug, 0.35 m past the bevelled (1:4) edge, approached from hard floor",
+   "group": "rugitem",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -3.0,
+     "y": -9.0,
+     "yaw": 0.0,
+     "sx": 0.07,
+     "sy": 0.15,
+     "h": 0.035,
+     "role": "target"
+    },
+    {
+     "x": -2.6,
+     "y": -9.0,
+     "yaw": 0.0,
+     "sx": 1.58,
+     "sy": 2.4,
+     "h": 0.01,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 10,
+   "item": "sock",
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_to_rug",
+   "below_envelope": false,
+   "cx": -3.0,
+   "cy": -9.0
+  },
+  {
+   "name": "rugitem_block20_10",
+   "cat": "block20 on a 10 mm rug, 0.35 m past the bevelled (1:4) edge, approached from hard floor",
+   "group": "rugitem",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 3.0,
+     "y": -9.0,
+     "yaw": 0.0,
+     "sx": 0.06,
+     "sy": 0.06,
+     "h": 0.03,
+     "role": "target"
+    },
+    {
+     "x": 3.4,
+     "y": -9.0,
+     "yaw": 0.0,
+     "sx": 1.58,
+     "sy": 2.4,
+     "h": 0.01,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 10,
+   "item": "block20",
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_to_rug",
+   "below_envelope": false,
+   "cx": 3.0,
+   "cy": -9.0
+  },
+  {
+   "name": "rugitem_pw55_10",
+   "cat": "pw55 on a 10 mm rug, 0.35 m past the bevelled (1:4) edge, approached from hard floor",
+   "group": "rugitem",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 9.0,
+     "y": -9.0,
+     "yaw": 0.0,
+     "sx": 0.05995,
+     "sy": 0.044,
+     "h": 0.032,
+     "role": "target"
+    },
+    {
+     "x": 9.4,
+     "y": -9.0,
+     "yaw": 0.0,
+     "sx": 1.58,
+     "sy": 2.4,
+     "h": 0.01,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 10,
+   "item": "pw55",
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_to_rug",
+   "below_envelope": false,
+   "cx": 9.0,
+   "cy": -9.0
+  },
+  {
+   "name": "rugitem_cord8_10",
+   "cat": "cord8 on a 10 mm rug, 0.35 m past the bevelled (1:4) edge, approached from hard floor",
+   "group": "rugitem",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 15.0,
+     "y": -9.0,
+     "yaw": 0.0,
+     "sx": 0.008,
+     "sy": 0.6,
+     "h": 0.018,
+     "role": "target"
+    },
+    {
+     "x": 15.4,
+     "y": -9.0,
+     "yaw": 0.0,
+     "sx": 1.58,
+     "sy": 2.4,
+     "h": 0.01,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 10,
+   "item": "cord8",
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_to_rug",
+   "below_envelope": false,
+   "cx": 15.0,
+   "cy": -9.0
+  },
+  {
+   "name": "rugcord_before_5",
+   "cat": "8 mm cord on the floor 0.20 m before the bevel foot of a 5 mm rug",
+   "group": "rugitem",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -15.0,
+     "y": -3.0,
+     "yaw": 0.0,
+     "sx": 0.008,
+     "sy": 0.6,
+     "h": 0.008,
+     "role": "target"
+    },
+    {
+     "x": -14.03,
+     "y": -3.0,
+     "yaw": 0.0,
+     "sx": 1.54,
+     "sy": 2.4,
+     "h": 0.005,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 5,
+   "item": "cord8_before",
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_to_rug",
+   "below_envelope": false,
+   "cx": -15.0,
+   "cy": -3.0
+  },
+  {
+   "name": "rugcord_before_10",
+   "cat": "8 mm cord on the floor 0.20 m before the bevel foot of a 10 mm rug",
+   "group": "rugitem",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -9.0,
+     "y": -3.0,
+     "yaw": 0.0,
+     "sx": 0.008,
+     "sy": 0.6,
+     "h": 0.008,
+     "role": "target"
+    },
+    {
+     "x": -8.01,
+     "y": -3.0,
+     "yaw": 0.0,
+     "sx": 1.58,
+     "sy": 2.4,
+     "h": 0.01,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 10,
+   "item": "cord8_before",
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_to_rug",
+   "below_envelope": false,
+   "cx": -9.0,
+   "cy": -3.0
+  },
+  {
+   "name": "rugcord_before10_10",
+   "cat": "8 mm cord on the floor 0.10 m before the bevel foot of a 10 mm rug",
+   "group": "rugitem",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -3.0,
+     "y": -3.0,
+     "yaw": 0.0,
+     "sx": 0.008,
+     "sy": 0.6,
+     "h": 0.008,
+     "role": "target"
+    },
+    {
+     "x": -2.11,
+     "y": -3.0,
+     "yaw": 0.0,
+     "sx": 1.58,
+     "sy": 2.4,
+     "h": 0.01,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 10,
+   "item": "cord8_before10",
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_to_rug",
+   "below_envelope": false,
+   "cx": -3.0,
+   "cy": -3.0
+  },
+  {
+   "name": "rugitem_sockflat15_8",
+   "cat": "sockflat15 on an 8 mm rug, 0.35 m past the edge",
+   "group": "rugitem",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 3.0,
+     "y": -3.0,
+     "yaw": 0.0,
+     "sx": 0.08,
+     "sy": 0.2,
+     "h": 0.023,
+     "role": "target"
+    },
+    {
+     "x": 3.4,
+     "y": -3.0,
+     "yaw": 0.0,
+     "sx": 1.564,
+     "sy": 2.4,
+     "h": 0.008,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 8,
+   "item": "sockflat15",
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_to_rug",
+   "below_envelope": false,
+   "cx": 3.0,
+   "cy": -3.0
+  },
+  {
+   "name": "rugitem_coil10_8",
+   "cat": "coil10 on an 8 mm rug, 0.35 m past the edge",
+   "group": "rugitem",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 9.0,
+     "y": -3.0,
+     "yaw": 0.0,
+     "sx": 0.15,
+     "sy": 0.15,
+     "h": 0.018,
+     "role": "target"
+    },
+    {
+     "x": 9.4,
+     "y": -3.0,
+     "yaw": 0.0,
+     "sx": 1.564,
+     "sy": 2.4,
+     "h": 0.008,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 8,
+   "item": "coil10",
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_to_rug",
+   "below_envelope": false,
+   "cx": 9.0,
+   "cy": -3.0
+  },
+  {
+   "name": "rugitem_block20_onedge_8",
+   "cat": "20 mm block standing on the bevel of an 8 mm rug edge",
+   "group": "rugitem",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 15.0,
+     "y": -3.0,
+     "yaw": 0.0,
+     "sx": 0.06,
+     "sy": 0.06,
+     "h": 0.02,
+     "role": "target"
+    },
+    {
+     "x": 15.77,
+     "y": -3.0,
+     "yaw": 0.0,
+     "sx": 1.564,
+     "sy": 2.4,
+     "h": 0.008,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 8,
+   "item": "block20_onedge",
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_to_rug",
+   "below_envelope": false,
+   "cx": 15.0,
+   "cy": -3.0
+  }
+ ]
+}

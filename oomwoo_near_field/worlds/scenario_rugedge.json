@@ -1,0 +1,2290 @@
+{
+ "arena": {
+  "x0": -19.0,
+  "x1": 19.0,
+  "y0": -19.0,
+  "y1": 25.0
+ },
+ "cells": [
+  {
+   "name": "rugedge_sock_8_f00",
+   "cat": "sock on the hard floor, far face touching the near foot of a 8 mm rug",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -15.0,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 0.07,
+     "sy": 0.15,
+     "h": 0.025,
+     "role": "target"
+    },
+    {
+     "x": -14.433,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 1.064,
+     "sy": 3.0,
+     "h": 0.008,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 8,
+   "item": "sock",
+   "where": "entry",
+   "edge_d_m": 0.0,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": -15.0,
+   "cy": -15.0
+  },
+  {
+   "name": "rugedge_sock_8_n05",
+   "cat": "sock ON a 8 mm rug, near face 0.05 m past the top near start",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -9.0,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 0.07,
+     "sy": 0.15,
+     "h": 0.033,
+     "role": "target"
+    },
+    {
+     "x": -8.585,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 1.064,
+     "sy": 3.0,
+     "h": 0.008,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 8,
+   "item": "sock",
+   "where": "entry",
+   "edge_d_m": 0.05,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": -9.0,
+   "cy": -15.0
+  },
+  {
+   "name": "rugedge_sock_8_n20",
+   "cat": "sock ON a 8 mm rug, near face 0.2 m past the top near start",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -3.0,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 0.07,
+     "sy": 0.15,
+     "h": 0.033,
+     "role": "target"
+    },
+    {
+     "x": -2.735,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 1.064,
+     "sy": 3.0,
+     "h": 0.008,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 8,
+   "item": "sock",
+   "where": "entry",
+   "edge_d_m": 0.2,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": -3.0,
+   "cy": -15.0
+  },
+  {
+   "name": "rugedge_block20_8_f00",
+   "cat": "block20 on the hard floor, far face touching the near foot of a 8 mm rug",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 3.0,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 0.06,
+     "sy": 0.06,
+     "h": 0.02,
+     "role": "target"
+    },
+    {
+     "x": 3.562,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 1.064,
+     "sy": 3.0,
+     "h": 0.008,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 8,
+   "item": "block20",
+   "where": "entry",
+   "edge_d_m": 0.0,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": 3.0,
+   "cy": -15.0
+  },
+  {
+   "name": "rugedge_block20_8_n05",
+   "cat": "block20 ON a 8 mm rug, near face 0.05 m past the top near start",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 9.0,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 0.06,
+     "sy": 0.06,
+     "h": 0.028,
+     "role": "target"
+    },
+    {
+     "x": 9.42,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 1.064,
+     "sy": 3.0,
+     "h": 0.008,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 8,
+   "item": "block20",
+   "where": "entry",
+   "edge_d_m": 0.05,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": 9.0,
+   "cy": -15.0
+  },
+  {
+   "name": "rugedge_block20_8_n20",
+   "cat": "block20 ON a 8 mm rug, near face 0.2 m past the top near start",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 15.0,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 0.06,
+     "sy": 0.06,
+     "h": 0.028,
+     "role": "target"
+    },
+    {
+     "x": 15.27,
+     "y": -15.0,
+     "yaw": 0.0,
+     "sx": 1.064,
+     "sy": 3.0,
+     "h": 0.008,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 8,
+   "item": "block20",
+   "where": "entry",
+   "edge_d_m": 0.2,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": 15.0,
+   "cy": -15.0
+  },
+  {
+   "name": "rugedge_pw55_8_f00",
+   "cat": "pw55 on the hard floor, far face touching the near foot of a 8 mm rug",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -15.0,
+     "y": -9.0,
+     "yaw": 0.0,
+     "sx": 0.05995,
+     "sy": 0.044,
+     "h": 0.022,
+     "role": "target"
+    },
+    {
+     "x": -14.438025,
+     "y": -9.0,
+     "yaw": 0.0,
+     "sx": 1.064,
+     "sy": 3.0,
+     "h": 0.008,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 8,
+   "item": "pw55",
+   "where": "entry",
+   "edge_d_m": 0.0,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": -15.0,
+   "cy": -9.0
+  },
+  {
+   "name": "rugedge_pw55_8_n05",
+   "cat": "pw55 ON a 8 mm rug, near face 0.05 m past the top near start",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -9.0,
+     "y": -9.0,
+     "yaw": 0.0,
+     "sx": 0.05995,
+     "sy": 0.044,
+     "h": 0.03,
+     "role": "target"
+    },
+    {
+     "x": -8.579975,
+     "y": -9.0,
+     "yaw": 0.0,
+     "sx": 1.064,
+     "sy": 3.0,
+     "h": 0.008,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 8,
+   "item": "pw55",
+   "where": "entry",
+   "edge_d_m": 0.05,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": -9.0,
+   "cy": -9.0
+  },
+  {
+   "name": "rugedge_pw55_8_n20",
+   "cat": "pw55 ON a 8 mm rug, near face 0.2 m past the top near start",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -3.0,
+     "y": -9.0,
+     "yaw": 0.0,
+     "sx": 0.05995,
+     "sy": 0.044,
+     "h": 0.03,
+     "role": "target"
+    },
+    {
+     "x": -2.729975,
+     "y": -9.0,
+     "yaw": 0.0,
+     "sx": 1.064,
+     "sy": 3.0,
+     "h": 0.008,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 8,
+   "item": "pw55",
+   "where": "entry",
+   "edge_d_m": 0.2,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": -3.0,
+   "cy": -9.0
+  },
+  {
+   "name": "rugedge_sockflat15_8_f00",
+   "cat": "sockflat15 on the hard floor, far face touching the near foot of a 8 mm rug",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 3.0,
+     "y": -9.0,
+     "yaw": 0.0,
+     "sx": 0.08,
+     "sy": 0.2,
+     "h": 0.015,
+     "role": "target"
+    },
+    {
+     "x": 3.572,
+     "y": -9.0,
+     "yaw": 0.0,
+     "sx": 1.064,
+     "sy": 3.0,
+     "h": 0.008,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 8,
+   "item": "sockflat15",
+   "where": "entry",
+   "edge_d_m": 0.0,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": 3.0,
+   "cy": -9.0
+  },
+  {
+   "name": "rugedge_sockflat15_8_n05",
+   "cat": "sockflat15 ON a 8 mm rug, near face 0.05 m past the top near start",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 9.0,
+     "y": -9.0,
+     "yaw": 0.0,
+     "sx": 0.08,
+     "sy": 0.2,
+     "h": 0.023,
+     "role": "target"
+    },
+    {
+     "x": 9.41,
+     "y": -9.0,
+     "yaw": 0.0,
+     "sx": 1.064,
+     "sy": 3.0,
+     "h": 0.008,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 8,
+   "item": "sockflat15",
+   "where": "entry",
+   "edge_d_m": 0.05,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": 9.0,
+   "cy": -9.0
+  },
+  {
+   "name": "rugedge_sockflat15_8_n20",
+   "cat": "sockflat15 ON a 8 mm rug, near face 0.2 m past the top near start",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 15.0,
+     "y": -9.0,
+     "yaw": 0.0,
+     "sx": 0.08,
+     "sy": 0.2,
+     "h": 0.023,
+     "role": "target"
+    },
+    {
+     "x": 15.26,
+     "y": -9.0,
+     "yaw": 0.0,
+     "sx": 1.064,
+     "sy": 3.0,
+     "h": 0.008,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 8,
+   "item": "sockflat15",
+   "where": "entry",
+   "edge_d_m": 0.2,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": 15.0,
+   "cy": -9.0
+  },
+  {
+   "name": "rugedge_sockflat15L_8_f00",
+   "cat": "sockflat15L on the hard floor, far face touching the near foot of a 8 mm rug",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -15.0,
+     "y": -3.0,
+     "yaw": 0.0,
+     "sx": 0.2,
+     "sy": 0.08,
+     "h": 0.015,
+     "role": "target"
+    },
+    {
+     "x": -14.368,
+     "y": -3.0,
+     "yaw": 0.0,
+     "sx": 1.064,
+     "sy": 3.0,
+     "h": 0.008,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 8,
+   "item": "sockflat15L",
+   "where": "entry",
+   "edge_d_m": 0.0,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": -15.0,
+   "cy": -3.0
+  },
+  {
+   "name": "rugedge_sockflat15L_8_n05",
+   "cat": "sockflat15L ON a 8 mm rug, near face 0.05 m past the top near start",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -9.0,
+     "y": -3.0,
+     "yaw": 0.0,
+     "sx": 0.2,
+     "sy": 0.08,
+     "h": 0.023,
+     "role": "target"
+    },
+    {
+     "x": -8.65,
+     "y": -3.0,
+     "yaw": 0.0,
+     "sx": 1.064,
+     "sy": 3.0,
+     "h": 0.008,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 8,
+   "item": "sockflat15L",
+   "where": "entry",
+   "edge_d_m": 0.05,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": -9.0,
+   "cy": -3.0
+  },
+  {
+   "name": "rugedge_sockflat15L_8_n20",
+   "cat": "sockflat15L ON a 8 mm rug, near face 0.2 m past the top near start",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -3.0,
+     "y": -3.0,
+     "yaw": 0.0,
+     "sx": 0.2,
+     "sy": 0.08,
+     "h": 0.023,
+     "role": "target"
+    },
+    {
+     "x": -2.8,
+     "y": -3.0,
+     "yaw": 0.0,
+     "sx": 1.064,
+     "sy": 3.0,
+     "h": 0.008,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 8,
+   "item": "sockflat15L",
+   "where": "entry",
+   "edge_d_m": 0.2,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": -3.0,
+   "cy": -3.0
+  },
+  {
+   "name": "rugedge_sock_10_f00",
+   "cat": "sock on the hard floor, far face touching the near foot of a 10 mm rug",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 3.0,
+     "y": -3.0,
+     "yaw": 0.0,
+     "sx": 0.07,
+     "sy": 0.15,
+     "h": 0.025,
+     "role": "target"
+    },
+    {
+     "x": 3.575,
+     "y": -3.0,
+     "yaw": 0.0,
+     "sx": 1.08,
+     "sy": 3.0,
+     "h": 0.01,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 10,
+   "item": "sock",
+   "where": "entry",
+   "edge_d_m": 0.0,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": 3.0,
+   "cy": -3.0
+  },
+  {
+   "name": "rugedge_sock_10_n05",
+   "cat": "sock ON a 10 mm rug, near face 0.05 m past the top near start",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 9.0,
+     "y": -3.0,
+     "yaw": 0.0,
+     "sx": 0.07,
+     "sy": 0.15,
+     "h": 0.035,
+     "role": "target"
+    },
+    {
+     "x": 9.415,
+     "y": -3.0,
+     "yaw": 0.0,
+     "sx": 1.08,
+     "sy": 3.0,
+     "h": 0.01,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 10,
+   "item": "sock",
+   "where": "entry",
+   "edge_d_m": 0.05,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": 9.0,
+   "cy": -3.0
+  },
+  {
+   "name": "rugedge_sock_10_n20",
+   "cat": "sock ON a 10 mm rug, near face 0.2 m past the top near start",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 15.0,
+     "y": -3.0,
+     "yaw": 0.0,
+     "sx": 0.07,
+     "sy": 0.15,
+     "h": 0.035,
+     "role": "target"
+    },
+    {
+     "x": 15.265,
+     "y": -3.0,
+     "yaw": 0.0,
+     "sx": 1.08,
+     "sy": 3.0,
+     "h": 0.01,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 10,
+   "item": "sock",
+   "where": "entry",
+   "edge_d_m": 0.2,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": 15.0,
+   "cy": -3.0
+  },
+  {
+   "name": "rugedge_block20_10_f00",
+   "cat": "block20 on the hard floor, far face touching the near foot of a 10 mm rug",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -15.0,
+     "y": 3.0,
+     "yaw": 0.0,
+     "sx": 0.06,
+     "sy": 0.06,
+     "h": 0.02,
+     "role": "target"
+    },
+    {
+     "x": -14.43,
+     "y": 3.0,
+     "yaw": 0.0,
+     "sx": 1.08,
+     "sy": 3.0,
+     "h": 0.01,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 10,
+   "item": "block20",
+   "where": "entry",
+   "edge_d_m": 0.0,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": -15.0,
+   "cy": 3.0
+  },
+  {
+   "name": "rugedge_block20_10_n05",
+   "cat": "block20 ON a 10 mm rug, near face 0.05 m past the top near start",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -9.0,
+     "y": 3.0,
+     "yaw": 0.0,
+     "sx": 0.06,
+     "sy": 0.06,
+     "h": 0.03,
+     "role": "target"
+    },
+    {
+     "x": -8.58,
+     "y": 3.0,
+     "yaw": 0.0,
+     "sx": 1.08,
+     "sy": 3.0,
+     "h": 0.01,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 10,
+   "item": "block20",
+   "where": "entry",
+   "edge_d_m": 0.05,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": -9.0,
+   "cy": 3.0
+  },
+  {
+   "name": "rugedge_block20_10_n20",
+   "cat": "block20 ON a 10 mm rug, near face 0.2 m past the top near start",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -3.0,
+     "y": 3.0,
+     "yaw": 0.0,
+     "sx": 0.06,
+     "sy": 0.06,
+     "h": 0.03,
+     "role": "target"
+    },
+    {
+     "x": -2.73,
+     "y": 3.0,
+     "yaw": 0.0,
+     "sx": 1.08,
+     "sy": 3.0,
+     "h": 0.01,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 10,
+   "item": "block20",
+   "where": "entry",
+   "edge_d_m": 0.2,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": -3.0,
+   "cy": 3.0
+  },
+  {
+   "name": "rugedge_pw55_10_f00",
+   "cat": "pw55 on the hard floor, far face touching the near foot of a 10 mm rug",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 3.0,
+     "y": 3.0,
+     "yaw": 0.0,
+     "sx": 0.05995,
+     "sy": 0.044,
+     "h": 0.022,
+     "role": "target"
+    },
+    {
+     "x": 3.569975,
+     "y": 3.0,
+     "yaw": 0.0,
+     "sx": 1.08,
+     "sy": 3.0,
+     "h": 0.01,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 10,
+   "item": "pw55",
+   "where": "entry",
+   "edge_d_m": 0.0,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": 3.0,
+   "cy": 3.0
+  },
+  {
+   "name": "rugedge_pw55_10_n05",
+   "cat": "pw55 ON a 10 mm rug, near face 0.05 m past the top near start",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 9.0,
+     "y": 3.0,
+     "yaw": 0.0,
+     "sx": 0.05995,
+     "sy": 0.044,
+     "h": 0.032,
+     "role": "target"
+    },
+    {
+     "x": 9.420025,
+     "y": 3.0,
+     "yaw": 0.0,
+     "sx": 1.08,
+     "sy": 3.0,
+     "h": 0.01,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 10,
+   "item": "pw55",
+   "where": "entry",
+   "edge_d_m": 0.05,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": 9.0,
+   "cy": 3.0
+  },
+  {
+   "name": "rugedge_pw55_10_n20",
+   "cat": "pw55 ON a 10 mm rug, near face 0.2 m past the top near start",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 15.0,
+     "y": 3.0,
+     "yaw": 0.0,
+     "sx": 0.05995,
+     "sy": 0.044,
+     "h": 0.032,
+     "role": "target"
+    },
+    {
+     "x": 15.270025,
+     "y": 3.0,
+     "yaw": 0.0,
+     "sx": 1.08,
+     "sy": 3.0,
+     "h": 0.01,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 10,
+   "item": "pw55",
+   "where": "entry",
+   "edge_d_m": 0.2,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": 15.0,
+   "cy": 3.0
+  },
+  {
+   "name": "rugedge_sockflat15_10_f00",
+   "cat": "sockflat15 on the hard floor, far face touching the near foot of a 10 mm rug",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -15.0,
+     "y": 9.0,
+     "yaw": 0.0,
+     "sx": 0.08,
+     "sy": 0.2,
+     "h": 0.015,
+     "role": "target"
+    },
+    {
+     "x": -14.42,
+     "y": 9.0,
+     "yaw": 0.0,
+     "sx": 1.08,
+     "sy": 3.0,
+     "h": 0.01,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 10,
+   "item": "sockflat15",
+   "where": "entry",
+   "edge_d_m": 0.0,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": -15.0,
+   "cy": 9.0
+  },
+  {
+   "name": "rugedge_sockflat15_10_n05",
+   "cat": "sockflat15 ON a 10 mm rug, near face 0.05 m past the top near start",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -9.0,
+     "y": 9.0,
+     "yaw": 0.0,
+     "sx": 0.08,
+     "sy": 0.2,
+     "h": 0.025,
+     "role": "target"
+    },
+    {
+     "x": -8.59,
+     "y": 9.0,
+     "yaw": 0.0,
+     "sx": 1.08,
+     "sy": 3.0,
+     "h": 0.01,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 10,
+   "item": "sockflat15",
+   "where": "entry",
+   "edge_d_m": 0.05,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": -9.0,
+   "cy": 9.0
+  },
+  {
+   "name": "rugedge_sockflat15_10_n20",
+   "cat": "sockflat15 ON a 10 mm rug, near face 0.2 m past the top near start",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -3.0,
+     "y": 9.0,
+     "yaw": 0.0,
+     "sx": 0.08,
+     "sy": 0.2,
+     "h": 0.025,
+     "role": "target"
+    },
+    {
+     "x": -2.74,
+     "y": 9.0,
+     "yaw": 0.0,
+     "sx": 1.08,
+     "sy": 3.0,
+     "h": 0.01,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 10,
+   "item": "sockflat15",
+   "where": "entry",
+   "edge_d_m": 0.2,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": -3.0,
+   "cy": 9.0
+  },
+  {
+   "name": "rugedge_sockflat15L_10_f00",
+   "cat": "sockflat15L on the hard floor, far face touching the near foot of a 10 mm rug",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 3.0,
+     "y": 9.0,
+     "yaw": 0.0,
+     "sx": 0.2,
+     "sy": 0.08,
+     "h": 0.015,
+     "role": "target"
+    },
+    {
+     "x": 3.64,
+     "y": 9.0,
+     "yaw": 0.0,
+     "sx": 1.08,
+     "sy": 3.0,
+     "h": 0.01,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 10,
+   "item": "sockflat15L",
+   "where": "entry",
+   "edge_d_m": 0.0,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": 3.0,
+   "cy": 9.0
+  },
+  {
+   "name": "rugedge_sockflat15L_10_n05",
+   "cat": "sockflat15L ON a 10 mm rug, near face 0.05 m past the top near start",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 9.0,
+     "y": 9.0,
+     "yaw": 0.0,
+     "sx": 0.2,
+     "sy": 0.08,
+     "h": 0.025,
+     "role": "target"
+    },
+    {
+     "x": 9.35,
+     "y": 9.0,
+     "yaw": 0.0,
+     "sx": 1.08,
+     "sy": 3.0,
+     "h": 0.01,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 10,
+   "item": "sockflat15L",
+   "where": "entry",
+   "edge_d_m": 0.05,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": 9.0,
+   "cy": 9.0
+  },
+  {
+   "name": "rugedge_sockflat15L_10_n20",
+   "cat": "sockflat15L ON a 10 mm rug, near face 0.2 m past the top near start",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 15.0,
+     "y": 9.0,
+     "yaw": 0.0,
+     "sx": 0.2,
+     "sy": 0.08,
+     "h": 0.025,
+     "role": "target"
+    },
+    {
+     "x": 15.2,
+     "y": 9.0,
+     "yaw": 0.0,
+     "sx": 1.08,
+     "sy": 3.0,
+     "h": 0.01,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 10,
+   "item": "sockflat15L",
+   "where": "entry",
+   "edge_d_m": 0.2,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": 15.0,
+   "cy": 9.0
+  },
+  {
+   "name": "rugedge_pw55_8_g00",
+   "cat": "pw55 on the hard floor, 0.0 m past the far foot of a 8 mm rug",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -15.0,
+     "y": 15.0,
+     "yaw": 0.0,
+     "sx": 0.05995,
+     "sy": 0.044,
+     "h": 0.022,
+     "role": "target"
+    },
+    {
+     "x": -15.561975,
+     "y": 15.0,
+     "yaw": 0.0,
+     "sx": 1.064,
+     "sy": 3.0,
+     "h": 0.008,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 8,
+   "item": "pw55",
+   "where": "far",
+   "edge_d_m": 0.0,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": -15.0,
+   "cy": 15.0
+  },
+  {
+   "name": "rugedge_pw55_8_g05",
+   "cat": "pw55 on the hard floor, 0.05 m past the far foot of a 8 mm rug",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -9.0,
+     "y": 15.0,
+     "yaw": 0.0,
+     "sx": 0.05995,
+     "sy": 0.044,
+     "h": 0.022,
+     "role": "target"
+    },
+    {
+     "x": -9.611975,
+     "y": 15.0,
+     "yaw": 0.0,
+     "sx": 1.064,
+     "sy": 3.0,
+     "h": 0.008,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 8,
+   "item": "pw55",
+   "where": "far",
+   "edge_d_m": 0.05,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": -9.0,
+   "cy": 15.0
+  },
+  {
+   "name": "rugedge_pw55_8_g10",
+   "cat": "pw55 on the hard floor, 0.1 m past the far foot of a 8 mm rug",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -3.0,
+     "y": 15.0,
+     "yaw": 0.0,
+     "sx": 0.05995,
+     "sy": 0.044,
+     "h": 0.022,
+     "role": "target"
+    },
+    {
+     "x": -3.661975,
+     "y": 15.0,
+     "yaw": 0.0,
+     "sx": 1.064,
+     "sy": 3.0,
+     "h": 0.008,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 8,
+   "item": "pw55",
+   "where": "far",
+   "edge_d_m": 0.1,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": -3.0,
+   "cy": 15.0
+  },
+  {
+   "name": "rugedge_pw55_8_on03",
+   "cat": "pw55 ON a 8 mm rug, far face 0.03 m before the top far end",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 3.0,
+     "y": 15.0,
+     "yaw": 0.0,
+     "sx": 0.05995,
+     "sy": 0.044,
+     "h": 0.03,
+     "role": "target"
+    },
+    {
+     "x": 2.559975,
+     "y": 15.0,
+     "yaw": 0.0,
+     "sx": 1.064,
+     "sy": 3.0,
+     "h": 0.008,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 8,
+   "item": "pw55",
+   "where": "far",
+   "edge_d_m": -0.03,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": 3.0,
+   "cy": 15.0
+  },
+  {
+   "name": "rugedge_sockflat15L_8_g00",
+   "cat": "sockflat15L on the hard floor, 0.0 m past the far foot of a 8 mm rug",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 9.0,
+     "y": 15.0,
+     "yaw": 0.0,
+     "sx": 0.2,
+     "sy": 0.08,
+     "h": 0.015,
+     "role": "target"
+    },
+    {
+     "x": 8.368,
+     "y": 15.0,
+     "yaw": 0.0,
+     "sx": 1.064,
+     "sy": 3.0,
+     "h": 0.008,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 8,
+   "item": "sockflat15L",
+   "where": "far",
+   "edge_d_m": 0.0,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": 9.0,
+   "cy": 15.0
+  },
+  {
+   "name": "rugedge_pw55_10_g00",
+   "cat": "pw55 on the hard floor, 0.0 m past the far foot of a 10 mm rug",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 15.0,
+     "y": 15.0,
+     "yaw": 0.0,
+     "sx": 0.05995,
+     "sy": 0.044,
+     "h": 0.022,
+     "role": "target"
+    },
+    {
+     "x": 14.430025,
+     "y": 15.0,
+     "yaw": 0.0,
+     "sx": 1.08,
+     "sy": 3.0,
+     "h": 0.01,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 10,
+   "item": "pw55",
+   "where": "far",
+   "edge_d_m": 0.0,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": 15.0,
+   "cy": 15.0
+  },
+  {
+   "name": "rugedge_pw55_10_g05",
+   "cat": "pw55 on the hard floor, 0.05 m past the far foot of a 10 mm rug",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -15.0,
+     "y": 21.0,
+     "yaw": 0.0,
+     "sx": 0.05995,
+     "sy": 0.044,
+     "h": 0.022,
+     "role": "target"
+    },
+    {
+     "x": -15.619975,
+     "y": 21.0,
+     "yaw": 0.0,
+     "sx": 1.08,
+     "sy": 3.0,
+     "h": 0.01,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 10,
+   "item": "pw55",
+   "where": "far",
+   "edge_d_m": 0.05,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": -15.0,
+   "cy": 21.0
+  },
+  {
+   "name": "rugedge_pw55_10_g10",
+   "cat": "pw55 on the hard floor, 0.1 m past the far foot of a 10 mm rug",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -9.0,
+     "y": 21.0,
+     "yaw": 0.0,
+     "sx": 0.05995,
+     "sy": 0.044,
+     "h": 0.022,
+     "role": "target"
+    },
+    {
+     "x": -9.669975,
+     "y": 21.0,
+     "yaw": 0.0,
+     "sx": 1.08,
+     "sy": 3.0,
+     "h": 0.01,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 10,
+   "item": "pw55",
+   "where": "far",
+   "edge_d_m": 0.1,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": -9.0,
+   "cy": 21.0
+  },
+  {
+   "name": "rugedge_pw55_10_on03",
+   "cat": "pw55 ON a 10 mm rug, far face 0.03 m before the top far end",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -3.0,
+     "y": 21.0,
+     "yaw": 0.0,
+     "sx": 0.05995,
+     "sy": 0.044,
+     "h": 0.032,
+     "role": "target"
+    },
+    {
+     "x": -3.440025,
+     "y": 21.0,
+     "yaw": 0.0,
+     "sx": 1.08,
+     "sy": 3.0,
+     "h": 0.01,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 10,
+   "item": "pw55",
+   "where": "far",
+   "edge_d_m": -0.03,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": -3.0,
+   "cy": 21.0
+  },
+  {
+   "name": "rugedge_sockflat15L_10_g00",
+   "cat": "sockflat15L on the hard floor, 0.0 m past the far foot of a 10 mm rug",
+   "group": "rugedge",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 3.0,
+     "y": 21.0,
+     "yaw": 0.0,
+     "sx": 0.2,
+     "sy": 0.08,
+     "h": 0.015,
+     "role": "target"
+    },
+    {
+     "x": 2.36,
+     "y": 21.0,
+     "yaw": 0.0,
+     "sx": 1.08,
+     "sy": 3.0,
+     "h": 0.01,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0,
+    20
+   ],
+   "lats": [
+    -0.05,
+    0.05
+   ],
+   "speeds": [
+    0.2
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "rug_h_mm": 10,
+   "item": "sockflat15L",
+   "where": "far",
+   "edge_d_m": 0.0,
+   "ramp_k": 4,
+   "expect": {
+    "outcome": "success",
+    "defn": "outcome definition: trigger = target, TD, >= 5 cm clearance at fire and at rest, no contact"
+   },
+   "floor_type": "plain_rug_plain",
+   "below_envelope": false,
+   "cx": 3.0,
+   "cy": 21.0
+  }
+ ]
+}

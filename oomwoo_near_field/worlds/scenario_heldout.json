@@ -1,0 +1,1344 @@
+{
+ "arena": {
+  "x0": -19.0,
+  "x1": 19.0,
+  "y0": -19.0,
+  "y1": 19.0
+ },
+ "cells": [
+  {
+   "name": "cord8",
+   "cat": "cord 8-9 mm",
+   "group": "heldout",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -15.0,
+     "y": -15.0,
+     "yaw": 0.29670597283903605,
+     "sx": 0.009,
+     "sy": 0.6,
+     "h": 0.009,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    15,
+    45,
+    -20
+   ],
+   "lats": [
+    -0.12,
+    0.04
+   ],
+   "speeds": [
+    0.25
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": -15.0,
+   "cy": -15.0
+  },
+  {
+   "name": "cord4",
+   "cat": "cord 4-5 mm (marginal)",
+   "group": "heldout",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -9.0,
+     "y": -15.0,
+     "yaw": 0.29670597283903605,
+     "sx": 0.005,
+     "sy": 0.6,
+     "h": 0.005,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    15,
+    45,
+    -20
+   ],
+   "lats": [
+    -0.12,
+    0.04
+   ],
+   "speeds": [
+    0.25
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": -9.0,
+   "cy": -15.0
+  },
+  {
+   "name": "cord8_parallel",
+   "cat": "cord 8 mm parallel to path",
+   "group": "heldout",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -3.0,
+     "y": -15.0,
+     "yaw": 1.3962634015954636,
+     "sx": 0.009,
+     "sy": 0.7,
+     "h": 0.009,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    10
+   ],
+   "lats": [
+    0.04,
+    -0.06
+   ],
+   "speeds": [
+    0.25
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": -3.0,
+   "cy": -15.0
+  },
+  {
+   "name": "coil",
+   "cat": "coiled cable (10-12 mm)",
+   "group": "heldout",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 3.0,
+     "y": -15.0,
+     "yaw": 0,
+     "sx": 0.13,
+     "sy": 0.13,
+     "h": 0.012,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    15,
+    45,
+    -20
+   ],
+   "lats": [
+    -0.12,
+    0.04
+   ],
+   "speeds": [
+    0.25
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": 3.0,
+   "cy": -15.0
+  },
+  {
+   "name": "ball",
+   "cat": "small ball (5-6 cm)",
+   "group": "heldout",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 9.0,
+     "y": -15.0,
+     "yaw": 0,
+     "sx": 0.06,
+     "sy": 0.06,
+     "h": 0.06,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    15,
+    45,
+    -20
+   ],
+   "lats": [
+    -0.12,
+    0.04
+   ],
+   "speeds": [
+    0.25
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": 9.0,
+   "cy": -15.0
+  },
+  {
+   "name": "block",
+   "cat": "low block 3.5-4 cm",
+   "group": "heldout",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 15.0,
+     "y": -15.0,
+     "yaw": 0.4363323129985824,
+     "sx": 0.04,
+     "sy": 0.06,
+     "h": 0.04,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    15,
+    45,
+    -20
+   ],
+   "lats": [
+    -0.12,
+    0.04
+   ],
+   "speeds": [
+    0.25
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": 15.0,
+   "cy": -15.0
+  },
+  {
+   "name": "lego_plate",
+   "cat": "flat plate 10-12 mm",
+   "group": "heldout",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -15.0,
+     "y": -9.0,
+     "yaw": 0.5235987755982988,
+     "sx": 0.06,
+     "sy": 0.1,
+     "h": 0.012,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    15,
+    45,
+    -20
+   ],
+   "lats": [
+    -0.12,
+    0.04
+   ],
+   "speeds": [
+    0.25
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": -15.0,
+   "cy": -9.0
+  },
+  {
+   "name": "blob",
+   "cat": "pet-waste-like blob 2.5-3 cm",
+   "group": "heldout",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -9.0,
+     "y": -9.0,
+     "yaw": 0,
+     "sx": 0.11,
+     "sy": 0.1,
+     "h": 0.03,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    15,
+    45,
+    -20
+   ],
+   "lats": [
+    -0.12,
+    0.04
+   ],
+   "speeds": [
+    0.25
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": -9.0,
+   "cy": -9.0
+  },
+  {
+   "name": "sock_flat",
+   "cat": "flat clothing 12-15 mm",
+   "group": "heldout",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -3.0,
+     "y": -9.0,
+     "yaw": 0.4886921905584123,
+     "sx": 0.09,
+     "sy": 0.18,
+     "h": 0.012,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    15,
+    45,
+    -20
+   ],
+   "lats": [
+    -0.12,
+    0.04
+   ],
+   "speeds": [
+    0.25
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": -3.0,
+   "cy": -9.0
+  },
+  {
+   "name": "sock",
+   "cat": "sock 3 cm",
+   "group": "heldout",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 3.0,
+     "y": -9.0,
+     "yaw": -0.5235987755982988,
+     "sx": 0.08,
+     "sy": 0.17,
+     "h": 0.03,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    15,
+    45,
+    -20
+   ],
+   "lats": [
+    -0.12,
+    0.04
+   ],
+   "speeds": [
+    0.25
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": 3.0,
+   "cy": -9.0
+  },
+  {
+   "name": "shoe_a",
+   "cat": "shoe 5-6 cm, other orientations",
+   "group": "heldout",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 9.0,
+     "y": -9.0,
+     "yaw": 1.9198621771937625,
+     "sx": 0.09,
+     "sy": 0.25,
+     "h": 0.05,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    15,
+    45,
+    -20
+   ],
+   "lats": [
+    -0.12,
+    0.04
+   ],
+   "speeds": [
+    0.25
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": 9.0,
+   "cy": -9.0
+  },
+  {
+   "name": "shoe_b",
+   "cat": "shoe 5-6 cm, other orientations",
+   "group": "heldout",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 15.0,
+     "y": -9.0,
+     "yaw": 0.3490658503988659,
+     "sx": 0.09,
+     "sy": 0.25,
+     "h": 0.05,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    15,
+    45,
+    -20
+   ],
+   "lats": [
+    -0.12,
+    0.04
+   ],
+   "speeds": [
+    0.25
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": 15.0,
+   "cy": -9.0
+  },
+  {
+   "name": "ramp_15",
+   "cat": "ramp/threshold 15 mm",
+   "group": "heldout",
+   "kind": "climb",
+   "rects": [
+    {
+     "x": -14.6,
+     "y": -3.0,
+     "yaw": 0,
+     "sx": 0.8,
+     "sy": 0.8,
+     "h": 0.015,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0
+   ],
+   "lats": [
+    -0.1,
+    0.05
+   ],
+   "speeds": [
+    0.25
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": -15.0,
+   "cy": -3.0
+  },
+  {
+   "name": "ramp_25",
+   "cat": "ramp/threshold 25 mm",
+   "group": "heldout",
+   "kind": "climb",
+   "rects": [
+    {
+     "x": -8.6,
+     "y": -3.0,
+     "yaw": 0,
+     "sx": 0.8,
+     "sy": 0.8,
+     "h": 0.025,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0
+   ],
+   "lats": [
+    -0.1,
+    0.05
+   ],
+   "speeds": [
+    0.25
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": -9.0,
+   "cy": -3.0
+  },
+  {
+   "name": "door_threshold",
+   "cat": "room-to-room threshold 20 mm",
+   "group": "heldout",
+   "kind": "climb",
+   "rects": [
+    {
+     "x": -3.0,
+     "y": -3.0,
+     "yaw": 0,
+     "sx": 0.04,
+     "sy": 0.9,
+     "h": 0.02,
+     "role": "target"
+    },
+    {
+     "x": -3.0,
+     "y": -2.15,
+     "yaw": 0,
+     "sx": 0.12,
+     "sy": 0.8,
+     "h": 0.5,
+     "role": "ignore"
+    },
+    {
+     "x": -3.0,
+     "y": -3.85,
+     "yaw": 0,
+     "sx": 0.12,
+     "sy": 0.8,
+     "h": 0.5,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    0
+   ],
+   "lats": [
+    -0.08,
+    0.04
+   ],
+   "speeds": [
+    0.25
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": -3.0,
+   "cy": -3.0
+  },
+  {
+   "name": "pair",
+   "cat": "two obstacles close together",
+   "group": "heldout",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 3.0,
+     "y": -3.12,
+     "yaw": 0.17453292519943295,
+     "sx": 0.05,
+     "sy": 0.05,
+     "h": 0.04,
+     "role": "target"
+    },
+    {
+     "x": 3.08,
+     "y": -2.88,
+     "yaw": -0.3490658503988659,
+     "sx": 0.08,
+     "sy": 0.18,
+     "h": 0.03,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    15,
+    45,
+    -20
+   ],
+   "lats": [
+    0.0,
+    0.03
+   ],
+   "speeds": [
+    0.25
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": 3.0,
+   "cy": -3.0
+  },
+  {
+   "name": "wall_adjacent",
+   "cat": "obstacle against a wall",
+   "group": "heldout",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 9.0,
+     "y": -3.0,
+     "yaw": 0,
+     "sx": 0.09,
+     "sy": 0.25,
+     "h": 0.05,
+     "role": "target"
+    },
+    {
+     "x": 9.22,
+     "y": -3.0,
+     "yaw": 0,
+     "sx": 0.1,
+     "sy": 1.6,
+     "h": 0.4,
+     "role": "ignore"
+    }
+   ],
+   "thetas": [
+    15,
+    45,
+    -20
+   ],
+   "lats": [
+    -0.12,
+    0.04
+   ],
+   "speeds": [
+    0.25
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": 9.0,
+   "cy": -3.0
+  },
+  {
+   "name": "legs",
+   "cat": "chair/table legs (tall, LiDAR-visible control)",
+   "group": "heldout",
+   "kind": "tall",
+   "rects": [
+    {
+     "x": 15.0,
+     "y": -3.0,
+     "yaw": 0,
+     "sx": 0.56,
+     "sy": 0.56,
+     "h": 0.45,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    10
+   ],
+   "lats": [
+    0.0
+   ],
+   "speeds": [
+    0.25
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": 15.0,
+   "cy": -3.0
+  },
+  {
+   "name": "carpet_thin_edge",
+   "cat": "carpet_thin step-up from hard floor (7 mm)",
+   "group": "heldout",
+   "kind": "climb",
+   "rects": [
+    {
+     "x": -14.1,
+     "y": 3.0,
+     "yaw": 0,
+     "sx": 1.4,
+     "sy": 2.4,
+     "h": 0.007,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    10
+   ],
+   "lats": [
+    -0.1,
+    0.05
+   ],
+   "speeds": [
+    0.25
+   ],
+   "conds": [
+    "pile_thin"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": -15.0,
+   "cy": 3.0
+  },
+  {
+   "name": "carpet_thin_sock",
+   "cat": "sock on carpet_thin (7 mm pile)",
+   "group": "heldout",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -9.0,
+     "y": 3.0,
+     "yaw": 0,
+     "sx": 0.08,
+     "sy": 0.2,
+     "h": 0.03,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    15
+   ],
+   "lats": [
+    -0.1,
+    0.04
+   ],
+   "speeds": [
+    0.25
+   ],
+   "conds": [
+    "pile_thin"
+   ],
+   "floor_z": 0.007,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": -9.0,
+   "cy": 3.0
+  },
+  {
+   "name": "carpet_thin_cord",
+   "cat": "cord 8 mm on carpet_thin",
+   "group": "heldout",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -3.0,
+     "y": 3.0,
+     "yaw": 0,
+     "sx": 0.008,
+     "sy": 0.6,
+     "h": 0.008,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    15
+   ],
+   "lats": [
+    -0.1,
+    0.04
+   ],
+   "speeds": [
+    0.25
+   ],
+   "conds": [
+    "pile_thin"
+   ],
+   "floor_z": 0.007,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": -3.0,
+   "cy": 3.0
+  },
+  {
+   "name": "carpet_normal_edge",
+   "cat": "carpet_normal step-up from hard floor (12 mm)",
+   "group": "heldout",
+   "kind": "climb",
+   "rects": [
+    {
+     "x": 3.9,
+     "y": 3.0,
+     "yaw": 0,
+     "sx": 1.4,
+     "sy": 2.4,
+     "h": 0.012,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    10
+   ],
+   "lats": [
+    -0.1,
+    0.05
+   ],
+   "speeds": [
+    0.25
+   ],
+   "conds": [
+    "pile_normal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": 3.0,
+   "cy": 3.0
+  },
+  {
+   "name": "carpet_normal_sock",
+   "cat": "sock on carpet_normal (12 mm pile)",
+   "group": "heldout",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 9.0,
+     "y": 3.0,
+     "yaw": 0,
+     "sx": 0.08,
+     "sy": 0.2,
+     "h": 0.03,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    15
+   ],
+   "lats": [
+    -0.1,
+    0.04
+   ],
+   "speeds": [
+    0.25
+   ],
+   "conds": [
+    "pile_normal"
+   ],
+   "floor_z": 0.012,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": 9.0,
+   "cy": 3.0
+  },
+  {
+   "name": "carpet_normal_cord",
+   "cat": "cord 8 mm on carpet_normal",
+   "group": "heldout",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 15.0,
+     "y": 3.0,
+     "yaw": 0,
+     "sx": 0.008,
+     "sy": 0.6,
+     "h": 0.008,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    15
+   ],
+   "lats": [
+    -0.1,
+    0.04
+   ],
+   "speeds": [
+    0.25
+   ],
+   "conds": [
+    "pile_normal"
+   ],
+   "floor_z": 0.012,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": 15.0,
+   "cy": 3.0
+  },
+  {
+   "name": "carpet_thick_edge",
+   "cat": "carpet_thick step-up from hard floor (16 mm)",
+   "group": "heldout",
+   "kind": "climb",
+   "rects": [
+    {
+     "x": -14.1,
+     "y": 9.0,
+     "yaw": 0,
+     "sx": 1.4,
+     "sy": 2.4,
+     "h": 0.016,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    10
+   ],
+   "lats": [
+    -0.1,
+    0.05
+   ],
+   "speeds": [
+    0.25
+   ],
+   "conds": [
+    "pile_thick"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": -15.0,
+   "cy": 9.0
+  },
+  {
+   "name": "carpet_thick_sock",
+   "cat": "sock on carpet_thick (16 mm pile)",
+   "group": "heldout",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -9.0,
+     "y": 9.0,
+     "yaw": 0,
+     "sx": 0.08,
+     "sy": 0.2,
+     "h": 0.03,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    15
+   ],
+   "lats": [
+    -0.1,
+    0.04
+   ],
+   "speeds": [
+    0.25
+   ],
+   "conds": [
+    "pile_thick"
+   ],
+   "floor_z": 0.016,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": -9.0,
+   "cy": 9.0
+  },
+  {
+   "name": "carpet_thick_cord",
+   "cat": "cord 8 mm on carpet_thick",
+   "group": "heldout",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -3.0,
+     "y": 9.0,
+     "yaw": 0,
+     "sx": 0.008,
+     "sy": 0.6,
+     "h": 0.008,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    15
+   ],
+   "lats": [
+    -0.1,
+    0.04
+   ],
+   "speeds": [
+    0.25
+   ],
+   "conds": [
+    "pile_thick"
+   ],
+   "floor_z": 0.016,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": -3.0,
+   "cy": 9.0
+  },
+  {
+   "name": "tile_grout",
+   "cat": "tile floor, grout 3 mm gaps, 2 mm lips",
+   "group": "heldout",
+   "kind": "trap",
+   "rects": [
+    {
+     "x": 3.0,
+     "y": 9.0,
+     "yaw": 0,
+     "sx": 2.8,
+     "sy": 1.4,
+     "h": 0.002,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    12
+   ],
+   "lats": [
+    0.0,
+    0.1
+   ],
+   "speeds": [
+    0.25
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "base",
+   "cx": 3.0,
+   "cy": 9.0
+  },
+  {
+   "name": "slope_0.7",
+   "cat": "floor slope 0.7 deg + sock",
+   "group": "heldout",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 9.0,
+     "y": 9.0,
+     "yaw": 0,
+     "sx": 0.08,
+     "sy": 0.2,
+     "h": 0.03,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0
+   ],
+   "lats": [
+    -0.06,
+    0.06
+   ],
+   "speeds": [
+    0.25
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.7,
+   "note": "",
+   "variant": "base",
+   "cx": 9.0,
+   "cy": 9.0
+  },
+  {
+   "name": "slope_1.5",
+   "cat": "floor slope 1.5 deg + sock",
+   "group": "heldout",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 15.0,
+     "y": 9.0,
+     "yaw": 0,
+     "sx": 0.08,
+     "sy": 0.2,
+     "h": 0.03,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0
+   ],
+   "lats": [
+    -0.06,
+    0.06
+   ],
+   "speeds": [
+    0.25
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 1.5,
+   "note": "",
+   "variant": "base",
+   "cx": 15.0,
+   "cy": 9.0
+  },
+  {
+   "name": "slope_gradient",
+   "cat": "slow 2 deg gradient, nothing on it",
+   "group": "heldout",
+   "kind": "trap",
+   "rects": [
+    {
+     "x": -15.0,
+     "y": 15.0,
+     "yaw": 0,
+     "sx": 4.0,
+     "sy": 1.0,
+     "h": 0.0,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    0
+   ],
+   "lats": [
+    0.0
+   ],
+   "speeds": [
+    0.25
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 1.5,
+   "note": "",
+   "variant": "base",
+   "cx": -15.0,
+   "cy": 15.0
+  },
+  {
+   "name": "cord8",
+   "cat": "cord 8-9 mm",
+   "group": "heldout",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -15.0,
+     "y": -15.0,
+     "yaw": 0.29670597283903605,
+     "sx": 0.009,
+     "sy": 0.6,
+     "h": 0.009,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    15
+   ],
+   "lats": [
+    -0.05
+   ],
+   "speeds": [
+    0.15,
+    0.35
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "speed",
+   "cx": -15.0,
+   "cy": -15.0
+  },
+  {
+   "name": "cord8",
+   "cat": "cord 8-9 mm",
+   "group": "heldout",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": -15.0,
+     "y": -15.0,
+     "yaw": 0.29670597283903605,
+     "sx": 0.009,
+     "sy": 0.6,
+     "h": 0.009,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    15
+   ],
+   "lats": [
+    -0.05
+   ],
+   "speeds": [
+    0.25
+   ],
+   "conds": [
+    "noise_range_1.5pct",
+    "dropout_10",
+    "dark_obj_50",
+    "mount_dz_+3mm",
+    "mount_pitch_-2deg",
+    "xtalk_4cols",
+    "dust_0.5",
+    "ambient_1.0",
+    "glossy_floor"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "degraded",
+   "cx": -15.0,
+   "cy": -15.0
+  },
+  {
+   "name": "sock",
+   "cat": "sock 3 cm",
+   "group": "heldout",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 3.0,
+     "y": -9.0,
+     "yaw": -0.5235987755982988,
+     "sx": 0.08,
+     "sy": 0.17,
+     "h": 0.03,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    15
+   ],
+   "lats": [
+    -0.05
+   ],
+   "speeds": [
+    0.15,
+    0.35
+   ],
+   "conds": [
+    "ideal"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "speed",
+   "cx": 3.0,
+   "cy": -9.0
+  },
+  {
+   "name": "sock",
+   "cat": "sock 3 cm",
+   "group": "heldout",
+   "kind": "obstacle",
+   "rects": [
+    {
+     "x": 3.0,
+     "y": -9.0,
+     "yaw": -0.5235987755982988,
+     "sx": 0.08,
+     "sy": 0.17,
+     "h": 0.03,
+     "role": "target"
+    }
+   ],
+   "thetas": [
+    15
+   ],
+   "lats": [
+    -0.05
+   ],
+   "speeds": [
+    0.25
+   ],
+   "conds": [
+    "noise_range_1.5pct",
+    "dropout_10",
+    "dark_obj_50",
+    "mount_dz_+3mm",
+    "mount_pitch_-2deg",
+    "xtalk_4cols",
+    "dust_0.5",
+    "ambient_1.0",
+    "glossy_floor"
+   ],
+   "floor_z": 0.0,
+   "slope_deg": 0.0,
+   "note": "",
+   "variant": "degraded",
+   "cx": 3.0,
+   "cy": -9.0
+  }
+ ]
+}

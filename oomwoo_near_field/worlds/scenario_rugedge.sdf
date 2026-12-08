@@ -1,0 +1,1561 @@
+<?xml version="1.0"?>
+<sdf version="1.10">
+  <world name="default">
+    <scene>
+      <shadows>false</shadows>
+      <ambient>0.4 0.4 0.4 1</ambient>
+      <background>0.7 0.7 0.7 1</background>
+    </scene>
+    <physics type="ode">
+      <real_time_update_rate>1000</real_time_update_rate>
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1</real_time_factor>
+    </physics>
+    <plugin name="gz::sim::systems::Physics" filename="gz-sim-physics-system"/>
+    <plugin name="gz::sim::systems::UserCommands" filename="gz-sim-user-commands-system"/>
+    <plugin name="gz::sim::systems::SceneBroadcaster" filename="gz-sim-scene-broadcaster-system"/>
+    <plugin name="gz::sim::systems::Sensors" filename="gz-sim-sensors-system">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+    <plugin name="gz::sim::systems::Imu" filename="gz-sim-imu-system"/>
+    <plugin name="gz::sim::systems::Contact" filename="gz-sim-contact-system"/>
+    <gravity>0 0 -9.8</gravity>
+    <light type="directional" name="sun">
+      <cast_shadows>false</cast_shadows>
+      <pose>0 0 10 0 0 0</pose>
+      <diffuse>0.9 0.9 0.9 1</diffuse>
+      <direction>-0.3 0.2 -1</direction>
+    </light>
+    <model name="ground_plane">
+      <static>true</static>
+      <link name="link">
+        <collision name="collision">
+          <geometry><plane><normal>0 0 1</normal><size>60 60</size></plane></geometry>
+          <surface><friction><ode><mu>1.0</mu><mu2>1.0</mu2></ode></friction></surface>
+        </collision>
+        <visual name="visual">
+          <geometry><plane><normal>0 0 1</normal><size>60 60</size></plane></geometry>
+          <material><ambient>0.6 0.55 0.45 1</ambient><diffuse>0.6 0.55 0.45 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name="wall_n">
+      <static>true</static>
+      <pose>0.0 25.05 0.3 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>38.2 0.1 0.6</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>38.2 0.1 0.6</size></box></geometry>
+          <material><ambient>0.9 0.9 0.9 1</ambient><diffuse>0.9 0.9 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="wall_s">
+      <static>true</static>
+      <pose>0.0 -19.05 0.3 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>38.2 0.1 0.6</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>38.2 0.1 0.6</size></box></geometry>
+          <material><ambient>0.9 0.9 0.9 1</ambient><diffuse>0.9 0.9 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="wall_e">
+      <static>true</static>
+      <pose>19.05 3.0 0.3 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.1 44.0 0.6</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.1 44.0 0.6</size></box></geometry>
+          <material><ambient>0.9 0.9 0.9 1</ambient><diffuse>0.9 0.9 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="wall_w">
+      <static>true</static>
+      <pose>-19.05 3.0 0.3 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.1 44.0 0.6</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.1 44.0 0.6</size></box></geometry>
+          <material><ambient>0.9 0.9 0.9 1</ambient><diffuse>0.9 0.9 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sock_8_f00_0">
+      <static>true</static>
+      <pose>-15.0 -15.0 0.0125 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.07 0.15 0.025</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.07 0.15 0.025</size></box></geometry>
+          <material><ambient>0.85 0.85 0.9 1</ambient><diffuse>0.85 0.85 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sock_8_f00_1_up">
+      <static>true</static>
+      <pose>-14.946575 -15.000000 -0.005701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sock_8_f00_1_top">
+      <static>true</static>
+      <pose>-14.433000 -15.000000 0.004000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sock_8_f00_1_down">
+      <static>true</static>
+      <pose>-13.919425 -15.000000 -0.005701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sock_8_n05_0">
+      <static>true</static>
+      <pose>-9.0 -15.0 0.0205 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.07 0.15 0.025</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.07 0.15 0.025</size></box></geometry>
+          <material><ambient>0.85 0.85 0.9 1</ambient><diffuse>0.85 0.85 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sock_8_n05_1_up">
+      <static>true</static>
+      <pose>-9.098575 -15.000000 -0.005701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sock_8_n05_1_top">
+      <static>true</static>
+      <pose>-8.585000 -15.000000 0.004000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sock_8_n05_1_down">
+      <static>true</static>
+      <pose>-8.071425 -15.000000 -0.005701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sock_8_n20_0">
+      <static>true</static>
+      <pose>-3.0 -15.0 0.0205 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.07 0.15 0.025</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.07 0.15 0.025</size></box></geometry>
+          <material><ambient>0.85 0.85 0.9 1</ambient><diffuse>0.85 0.85 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sock_8_n20_1_up">
+      <static>true</static>
+      <pose>-3.248575 -15.000000 -0.005701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sock_8_n20_1_top">
+      <static>true</static>
+      <pose>-2.735000 -15.000000 0.004000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sock_8_n20_1_down">
+      <static>true</static>
+      <pose>-2.221425 -15.000000 -0.005701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_block20_8_f00_0">
+      <static>true</static>
+      <pose>3.0 -15.0 0.01 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.06 0.06 0.02</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.06 0.06 0.02</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_block20_8_f00_1_up">
+      <static>true</static>
+      <pose>3.048425 -15.000000 -0.005701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_block20_8_f00_1_top">
+      <static>true</static>
+      <pose>3.562000 -15.000000 0.004000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_block20_8_f00_1_down">
+      <static>true</static>
+      <pose>4.075575 -15.000000 -0.005701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_block20_8_n05_0">
+      <static>true</static>
+      <pose>9.0 -15.0 0.018 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.06 0.06 0.02</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.06 0.06 0.02</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_block20_8_n05_1_up">
+      <static>true</static>
+      <pose>8.906425 -15.000000 -0.005701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_block20_8_n05_1_top">
+      <static>true</static>
+      <pose>9.420000 -15.000000 0.004000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_block20_8_n05_1_down">
+      <static>true</static>
+      <pose>9.933575 -15.000000 -0.005701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_block20_8_n20_0">
+      <static>true</static>
+      <pose>15.0 -15.0 0.018 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.06 0.06 0.02</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.06 0.06 0.02</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_block20_8_n20_1_up">
+      <static>true</static>
+      <pose>14.756425 -15.000000 -0.005701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_block20_8_n20_1_top">
+      <static>true</static>
+      <pose>15.270000 -15.000000 0.004000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_block20_8_n20_1_down">
+      <static>true</static>
+      <pose>15.783575 -15.000000 -0.005701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_8_f00_0"><static>true</static><pose>-15.007975 -9.0 0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.022</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.022</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_8_f00_1"><static>true</static><pose>-14.982125 -8.9934 -0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.0121</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.0121</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_8_f00_2"><static>true</static><pose>-14.994225 -9.0121 0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.00935</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.00935</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_8_f00_3_up">
+      <static>true</static>
+      <pose>-14.951600 -9.000000 -0.005701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_8_f00_3_top">
+      <static>true</static>
+      <pose>-14.438025 -9.000000 0.004000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_8_f00_3_down">
+      <static>true</static>
+      <pose>-13.924450 -9.000000 -0.005701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_8_n05_0"><static>true</static><pose>-9.007975 -9.0 0.008 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.022</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.022</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_8_n05_1"><static>true</static><pose>-8.982125 -8.9934 0.008 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.0121</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.0121</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_8_n05_2"><static>true</static><pose>-8.994225 -9.0121 0.008 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.00935</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.00935</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_8_n05_3_up">
+      <static>true</static>
+      <pose>-9.093550 -9.000000 -0.005701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_8_n05_3_top">
+      <static>true</static>
+      <pose>-8.579975 -9.000000 0.004000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_8_n05_3_down">
+      <static>true</static>
+      <pose>-8.066400 -9.000000 -0.005701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_8_n20_0"><static>true</static><pose>-3.007975 -9.0 0.008 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.022</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.022</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_8_n20_1"><static>true</static><pose>-2.982125 -8.9934 0.008 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.0121</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.0121</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_8_n20_2"><static>true</static><pose>-2.994225 -9.0121 0.008 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.00935</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.00935</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_8_n20_3_up">
+      <static>true</static>
+      <pose>-3.243550 -9.000000 -0.005701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_8_n20_3_top">
+      <static>true</static>
+      <pose>-2.729975 -9.000000 0.004000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_8_n20_3_down">
+      <static>true</static>
+      <pose>-2.216400 -9.000000 -0.005701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15_8_f00_0">
+      <static>true</static>
+      <pose>3.0 -9.0 0.0075 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.08 0.2 0.015</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.08 0.2 0.015</size></box></geometry>
+          <material><ambient>0.85 0.85 0.9 1</ambient><diffuse>0.85 0.85 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15_8_f00_1_up">
+      <static>true</static>
+      <pose>3.058425 -9.000000 -0.005701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15_8_f00_1_top">
+      <static>true</static>
+      <pose>3.572000 -9.000000 0.004000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15_8_f00_1_down">
+      <static>true</static>
+      <pose>4.085575 -9.000000 -0.005701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15_8_n05_0">
+      <static>true</static>
+      <pose>9.0 -9.0 0.0155 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.08 0.2 0.015</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.08 0.2 0.015</size></box></geometry>
+          <material><ambient>0.85 0.85 0.9 1</ambient><diffuse>0.85 0.85 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15_8_n05_1_up">
+      <static>true</static>
+      <pose>8.896425 -9.000000 -0.005701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15_8_n05_1_top">
+      <static>true</static>
+      <pose>9.410000 -9.000000 0.004000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15_8_n05_1_down">
+      <static>true</static>
+      <pose>9.923575 -9.000000 -0.005701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15_8_n20_0">
+      <static>true</static>
+      <pose>15.0 -9.0 0.0155 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.08 0.2 0.015</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.08 0.2 0.015</size></box></geometry>
+          <material><ambient>0.85 0.85 0.9 1</ambient><diffuse>0.85 0.85 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15_8_n20_1_up">
+      <static>true</static>
+      <pose>14.746425 -9.000000 -0.005701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15_8_n20_1_top">
+      <static>true</static>
+      <pose>15.260000 -9.000000 0.004000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15_8_n20_1_down">
+      <static>true</static>
+      <pose>15.773575 -9.000000 -0.005701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15L_8_f00_0">
+      <static>true</static>
+      <pose>-15.0 -3.0 0.0075 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.2 0.08 0.015</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.2 0.08 0.015</size></box></geometry>
+          <material><ambient>0.85 0.85 0.9 1</ambient><diffuse>0.85 0.85 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15L_8_f00_1_up">
+      <static>true</static>
+      <pose>-14.881575 -3.000000 -0.005701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15L_8_f00_1_top">
+      <static>true</static>
+      <pose>-14.368000 -3.000000 0.004000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15L_8_f00_1_down">
+      <static>true</static>
+      <pose>-13.854425 -3.000000 -0.005701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15L_8_n05_0">
+      <static>true</static>
+      <pose>-9.0 -3.0 0.0155 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.2 0.08 0.015</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.2 0.08 0.015</size></box></geometry>
+          <material><ambient>0.85 0.85 0.9 1</ambient><diffuse>0.85 0.85 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15L_8_n05_1_up">
+      <static>true</static>
+      <pose>-9.163575 -3.000000 -0.005701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15L_8_n05_1_top">
+      <static>true</static>
+      <pose>-8.650000 -3.000000 0.004000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15L_8_n05_1_down">
+      <static>true</static>
+      <pose>-8.136425 -3.000000 -0.005701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15L_8_n20_0">
+      <static>true</static>
+      <pose>-3.0 -3.0 0.0155 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.2 0.08 0.015</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.2 0.08 0.015</size></box></geometry>
+          <material><ambient>0.85 0.85 0.9 1</ambient><diffuse>0.85 0.85 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15L_8_n20_1_up">
+      <static>true</static>
+      <pose>-3.313575 -3.000000 -0.005701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15L_8_n20_1_top">
+      <static>true</static>
+      <pose>-2.800000 -3.000000 0.004000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15L_8_n20_1_down">
+      <static>true</static>
+      <pose>-2.286425 -3.000000 -0.005701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sock_10_f00_0">
+      <static>true</static>
+      <pose>3.0 -3.0 0.0125 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.07 0.15 0.025</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.07 0.15 0.025</size></box></geometry>
+          <material><ambient>0.85 0.85 0.9 1</ambient><diffuse>0.85 0.85 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sock_10_f00_1_up">
+      <static>true</static>
+      <pose>3.057425 -3.000000 -0.004701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sock_10_f00_1_top">
+      <static>true</static>
+      <pose>3.575000 -3.000000 0.005000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sock_10_f00_1_down">
+      <static>true</static>
+      <pose>4.092575 -3.000000 -0.004701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sock_10_n05_0">
+      <static>true</static>
+      <pose>9.0 -3.0 0.0225 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.07 0.15 0.025</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.07 0.15 0.025</size></box></geometry>
+          <material><ambient>0.85 0.85 0.9 1</ambient><diffuse>0.85 0.85 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sock_10_n05_1_up">
+      <static>true</static>
+      <pose>8.897425 -3.000000 -0.004701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sock_10_n05_1_top">
+      <static>true</static>
+      <pose>9.415000 -3.000000 0.005000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sock_10_n05_1_down">
+      <static>true</static>
+      <pose>9.932575 -3.000000 -0.004701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sock_10_n20_0">
+      <static>true</static>
+      <pose>15.0 -3.0 0.0225 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.07 0.15 0.025</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.07 0.15 0.025</size></box></geometry>
+          <material><ambient>0.85 0.85 0.9 1</ambient><diffuse>0.85 0.85 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sock_10_n20_1_up">
+      <static>true</static>
+      <pose>14.747425 -3.000000 -0.004701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sock_10_n20_1_top">
+      <static>true</static>
+      <pose>15.265000 -3.000000 0.005000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sock_10_n20_1_down">
+      <static>true</static>
+      <pose>15.782575 -3.000000 -0.004701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_block20_10_f00_0">
+      <static>true</static>
+      <pose>-15.0 3.0 0.01 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.06 0.06 0.02</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.06 0.06 0.02</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_block20_10_f00_1_up">
+      <static>true</static>
+      <pose>-14.947575 3.000000 -0.004701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_block20_10_f00_1_top">
+      <static>true</static>
+      <pose>-14.430000 3.000000 0.005000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_block20_10_f00_1_down">
+      <static>true</static>
+      <pose>-13.912425 3.000000 -0.004701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_block20_10_n05_0">
+      <static>true</static>
+      <pose>-9.0 3.0 0.02 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.06 0.06 0.02</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.06 0.06 0.02</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_block20_10_n05_1_up">
+      <static>true</static>
+      <pose>-9.097575 3.000000 -0.004701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_block20_10_n05_1_top">
+      <static>true</static>
+      <pose>-8.580000 3.000000 0.005000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_block20_10_n05_1_down">
+      <static>true</static>
+      <pose>-8.062425 3.000000 -0.004701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_block20_10_n20_0">
+      <static>true</static>
+      <pose>-3.0 3.0 0.02 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.06 0.06 0.02</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.06 0.06 0.02</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_block20_10_n20_1_up">
+      <static>true</static>
+      <pose>-3.247575 3.000000 -0.004701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_block20_10_n20_1_top">
+      <static>true</static>
+      <pose>-2.730000 3.000000 0.005000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_block20_10_n20_1_down">
+      <static>true</static>
+      <pose>-2.212425 3.000000 -0.004701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_10_f00_0"><static>true</static><pose>2.992025 3.0 0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.022</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.022</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_10_f00_1"><static>true</static><pose>3.017875 3.0066 -0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.0121</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.0121</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_10_f00_2"><static>true</static><pose>3.005775 2.9879 0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.00935</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.00935</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_10_f00_3_up">
+      <static>true</static>
+      <pose>3.052400 3.000000 -0.004701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_10_f00_3_top">
+      <static>true</static>
+      <pose>3.569975 3.000000 0.005000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_10_f00_3_down">
+      <static>true</static>
+      <pose>4.087550 3.000000 -0.004701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_10_n05_0"><static>true</static><pose>8.992025 3.0 0.01 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.022</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.022</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_10_n05_1"><static>true</static><pose>9.017875 3.0066 0.01 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.0121</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.0121</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_10_n05_2"><static>true</static><pose>9.005775 2.9879 0.01 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.00935</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.00935</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_10_n05_3_up">
+      <static>true</static>
+      <pose>8.902450 3.000000 -0.004701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_10_n05_3_top">
+      <static>true</static>
+      <pose>9.420025 3.000000 0.005000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_10_n05_3_down">
+      <static>true</static>
+      <pose>9.937600 3.000000 -0.004701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_10_n20_0"><static>true</static><pose>14.992025 3.0 0.01 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.022</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.022</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_10_n20_1"><static>true</static><pose>15.017875 3.0066 0.01 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.0121</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.0121</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_10_n20_2"><static>true</static><pose>15.005775 2.9879 0.01 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.00935</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.00935</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_10_n20_3_up">
+      <static>true</static>
+      <pose>14.752450 3.000000 -0.004701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_10_n20_3_top">
+      <static>true</static>
+      <pose>15.270025 3.000000 0.005000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_10_n20_3_down">
+      <static>true</static>
+      <pose>15.787600 3.000000 -0.004701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15_10_f00_0">
+      <static>true</static>
+      <pose>-15.0 9.0 0.0075 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.08 0.2 0.015</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.08 0.2 0.015</size></box></geometry>
+          <material><ambient>0.85 0.85 0.9 1</ambient><diffuse>0.85 0.85 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15_10_f00_1_up">
+      <static>true</static>
+      <pose>-14.937575 9.000000 -0.004701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15_10_f00_1_top">
+      <static>true</static>
+      <pose>-14.420000 9.000000 0.005000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15_10_f00_1_down">
+      <static>true</static>
+      <pose>-13.902425 9.000000 -0.004701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15_10_n05_0">
+      <static>true</static>
+      <pose>-9.0 9.0 0.0175 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.08 0.2 0.015</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.08 0.2 0.015</size></box></geometry>
+          <material><ambient>0.85 0.85 0.9 1</ambient><diffuse>0.85 0.85 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15_10_n05_1_up">
+      <static>true</static>
+      <pose>-9.107575 9.000000 -0.004701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15_10_n05_1_top">
+      <static>true</static>
+      <pose>-8.590000 9.000000 0.005000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15_10_n05_1_down">
+      <static>true</static>
+      <pose>-8.072425 9.000000 -0.004701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15_10_n20_0">
+      <static>true</static>
+      <pose>-3.0 9.0 0.0175 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.08 0.2 0.015</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.08 0.2 0.015</size></box></geometry>
+          <material><ambient>0.85 0.85 0.9 1</ambient><diffuse>0.85 0.85 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15_10_n20_1_up">
+      <static>true</static>
+      <pose>-3.257575 9.000000 -0.004701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15_10_n20_1_top">
+      <static>true</static>
+      <pose>-2.740000 9.000000 0.005000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15_10_n20_1_down">
+      <static>true</static>
+      <pose>-2.222425 9.000000 -0.004701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15L_10_f00_0">
+      <static>true</static>
+      <pose>3.0 9.0 0.0075 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.2 0.08 0.015</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.2 0.08 0.015</size></box></geometry>
+          <material><ambient>0.85 0.85 0.9 1</ambient><diffuse>0.85 0.85 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15L_10_f00_1_up">
+      <static>true</static>
+      <pose>3.122425 9.000000 -0.004701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15L_10_f00_1_top">
+      <static>true</static>
+      <pose>3.640000 9.000000 0.005000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15L_10_f00_1_down">
+      <static>true</static>
+      <pose>4.157575 9.000000 -0.004701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15L_10_n05_0">
+      <static>true</static>
+      <pose>9.0 9.0 0.0175 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.2 0.08 0.015</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.2 0.08 0.015</size></box></geometry>
+          <material><ambient>0.85 0.85 0.9 1</ambient><diffuse>0.85 0.85 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15L_10_n05_1_up">
+      <static>true</static>
+      <pose>8.832425 9.000000 -0.004701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15L_10_n05_1_top">
+      <static>true</static>
+      <pose>9.350000 9.000000 0.005000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15L_10_n05_1_down">
+      <static>true</static>
+      <pose>9.867575 9.000000 -0.004701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15L_10_n20_0">
+      <static>true</static>
+      <pose>15.0 9.0 0.0175 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.2 0.08 0.015</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.2 0.08 0.015</size></box></geometry>
+          <material><ambient>0.85 0.85 0.9 1</ambient><diffuse>0.85 0.85 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15L_10_n20_1_up">
+      <static>true</static>
+      <pose>14.682425 9.000000 -0.004701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15L_10_n20_1_top">
+      <static>true</static>
+      <pose>15.200000 9.000000 0.005000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15L_10_n20_1_down">
+      <static>true</static>
+      <pose>15.717575 9.000000 -0.004701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_8_g00_0"><static>true</static><pose>-15.007975 15.0 0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.022</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.022</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_8_g00_1"><static>true</static><pose>-14.982125 15.0066 -0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.0121</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.0121</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_8_g00_2"><static>true</static><pose>-14.994225 14.9879 0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.00935</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.00935</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_8_g00_3_up">
+      <static>true</static>
+      <pose>-16.075550 15.000000 -0.005701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_8_g00_3_top">
+      <static>true</static>
+      <pose>-15.561975 15.000000 0.004000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_8_g00_3_down">
+      <static>true</static>
+      <pose>-15.048400 15.000000 -0.005701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_8_g05_0"><static>true</static><pose>-9.007975 15.0 0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.022</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.022</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_8_g05_1"><static>true</static><pose>-8.982125 15.0066 -0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.0121</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.0121</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_8_g05_2"><static>true</static><pose>-8.994225 14.9879 0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.00935</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.00935</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_8_g05_3_up">
+      <static>true</static>
+      <pose>-10.125550 15.000000 -0.005701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_8_g05_3_top">
+      <static>true</static>
+      <pose>-9.611975 15.000000 0.004000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_8_g05_3_down">
+      <static>true</static>
+      <pose>-9.098400 15.000000 -0.005701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_8_g10_0"><static>true</static><pose>-3.007975 15.0 0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.022</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.022</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_8_g10_1"><static>true</static><pose>-2.982125 15.0066 -0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.0121</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.0121</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_8_g10_2"><static>true</static><pose>-2.994225 14.9879 0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.00935</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.00935</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_8_g10_3_up">
+      <static>true</static>
+      <pose>-4.175550 15.000000 -0.005701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_8_g10_3_top">
+      <static>true</static>
+      <pose>-3.661975 15.000000 0.004000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_8_g10_3_down">
+      <static>true</static>
+      <pose>-3.148400 15.000000 -0.005701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_8_on03_0"><static>true</static><pose>2.992025 15.0 0.008 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.022</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.022</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_8_on03_1"><static>true</static><pose>3.017875 15.0066 0.008 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.0121</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.0121</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_8_on03_2"><static>true</static><pose>3.005775 14.9879 0.008 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.00935</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.00935</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_8_on03_3_up">
+      <static>true</static>
+      <pose>2.046400 15.000000 -0.005701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_8_on03_3_top">
+      <static>true</static>
+      <pose>2.559975 15.000000 0.004000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_8_on03_3_down">
+      <static>true</static>
+      <pose>3.073550 15.000000 -0.005701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15L_8_g00_0">
+      <static>true</static>
+      <pose>9.0 15.0 0.0075 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.2 0.08 0.015</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.2 0.08 0.015</size></box></geometry>
+          <material><ambient>0.85 0.85 0.9 1</ambient><diffuse>0.85 0.85 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15L_8_g00_1_up">
+      <static>true</static>
+      <pose>7.854425 15.000000 -0.005701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15L_8_g00_1_top">
+      <static>true</static>
+      <pose>8.368000 15.000000 0.004000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.008000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15L_8_g00_1_down">
+      <static>true</static>
+      <pose>8.881575 15.000000 -0.005701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.032985 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_10_g00_0"><static>true</static><pose>14.992025 15.0 0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.022</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.022</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_10_g00_1"><static>true</static><pose>15.017875 15.0066 -0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.0121</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.0121</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_10_g00_2"><static>true</static><pose>15.005775 14.9879 0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.00935</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.00935</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_10_g00_3_up">
+      <static>true</static>
+      <pose>13.912450 15.000000 -0.004701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_10_g00_3_top">
+      <static>true</static>
+      <pose>14.430025 15.000000 0.005000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_10_g00_3_down">
+      <static>true</static>
+      <pose>14.947600 15.000000 -0.004701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_10_g05_0"><static>true</static><pose>-15.007975 21.0 0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.022</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.022</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_10_g05_1"><static>true</static><pose>-14.982125 21.0066 -0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.0121</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.0121</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_10_g05_2"><static>true</static><pose>-14.994225 20.9879 0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.00935</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.00935</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_10_g05_3_up">
+      <static>true</static>
+      <pose>-16.137550 21.000000 -0.004701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_10_g05_3_top">
+      <static>true</static>
+      <pose>-15.619975 21.000000 0.005000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_10_g05_3_down">
+      <static>true</static>
+      <pose>-15.102400 21.000000 -0.004701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_10_g10_0"><static>true</static><pose>-9.007975 21.0 0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.022</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.022</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_10_g10_1"><static>true</static><pose>-8.982125 21.0066 -0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.0121</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.0121</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_10_g10_2"><static>true</static><pose>-8.994225 20.9879 0.0 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.00935</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.00935</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_10_g10_3_up">
+      <static>true</static>
+      <pose>-10.187550 21.000000 -0.004701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_10_g10_3_top">
+      <static>true</static>
+      <pose>-9.669975 21.000000 0.005000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_10_g10_3_down">
+      <static>true</static>
+      <pose>-9.152400 21.000000 -0.004701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_10_on03_0"><static>true</static><pose>-3.007975 21.0 0.01 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.022</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.022</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_10_on03_1"><static>true</static><pose>-2.982125 21.0066 0.01 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.0121</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.0121</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_10_on03_2"><static>true</static><pose>-2.994225 20.9879 0.01 0 0 0</pose><link name="link">
+      <collision name="c"><geometry><sphere><radius>0.00935</radius></sphere></geometry></collision>
+      <visual name="v"><geometry><sphere><radius>0.00935</radius></sphere></geometry><material><ambient>0.12 0.08 0.05 1</ambient><diffuse>0.12 0.08 0.05 1</diffuse></material></visual>
+    </link></model>
+    <model name="rugedge_pw55_10_on03_3_up">
+      <static>true</static>
+      <pose>-3.957600 21.000000 -0.004701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_10_on03_3_top">
+      <static>true</static>
+      <pose>-3.440025 21.000000 0.005000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_pw55_10_on03_3_down">
+      <static>true</static>
+      <pose>-2.922450 21.000000 -0.004701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15L_10_g00_0">
+      <static>true</static>
+      <pose>3.0 21.0 0.0075 0 0 0.0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.2 0.08 0.015</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.2 0.08 0.015</size></box></geometry>
+          <material><ambient>0.85 0.85 0.9 1</ambient><diffuse>0.85 0.85 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15L_10_g00_1_up">
+      <static>true</static>
+      <pose>1.842425 21.000000 -0.004701 0 -0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15L_10_g00_1_top">
+      <static>true</static>
+      <pose>2.360000 21.000000 0.005000 0 0.000000 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.000000 3.000000 0.010000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="rugedge_sockflat15L_10_g00_1_down">
+      <static>true</static>
+      <pose>2.877575 21.000000 -0.004701 0 0.244979 0.000000</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.041231 3.000000 0.020000</size></box></geometry>
+          <material><ambient>0.8 0.3 0.2 1</ambient><diffuse>0.8 0.3 0.2 1</diffuse></material></visual>
+      </link>
+    </model>
+  </world>
+</sdf>

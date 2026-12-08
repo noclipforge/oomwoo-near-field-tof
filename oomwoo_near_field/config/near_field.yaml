@@ -1,0 +1,55 @@
+# Parameters for oomwoo_near_field.  Every key under ros__parameters that is also a
+# field of core.Params overrides that default (see core.py for units/comments).
+near_field_node:
+  ros__parameters:
+    input_topic: /tof_front/points
+    base_frame: base_link
+    odom_frame: odom
+    publish_markers: true
+    # --- ranges / geometry
+    min_range: 0.04
+    max_range: 1.2
+    base_radius: 0.1745
+    floor_z_prior: -0.013      # floor z in base_link (base_link is 13 mm above the floor in oomwoo_one)
+    # --- floor plane fit (steep downward rays)
+    fit_el_max_deg: -10.0
+    fit_max_range: 0.5
+    min_fit_pts: 10
+    sigma_range: 0.005
+    prior_sigma_c: 0.02
+    prior_sigma_slope: 0.05
+    fit_gates: [0.03, 0.012, 0.008]
+    refine_gate: 0.004
+    refine_max_range: 1.0
+    max_fit_offset: 0.04
+    max_fit_slope: 0.12
+    plane_ema: 0.5
+    # --- classification
+    h_obs: 0.010               # height above fitted floor => obstacle
+    h_obs_low: 0.008           # lower height allowed when the ray hit is range-shortened
+    short_gate: 0.04
+    use_short_gate: true
+    h_clear: 0.003
+    h_max: 0.5
+    # --- persistence (odom-frame grid memory)
+    use_memory: true
+    cell: 0.02
+    ttl: 4.0
+    min_hits: 2
+    support_radius: 0.10
+    h_instant: 0.03
+    max_hits: 8
+    clear_dec: 1
+    prune_range: 1.6
+    out_range: 1.2
+    jump_dist: 0.5
+    # --- attitude + fit stability
+    imu_topic: /imu            # '' = fit pitch/roll from the cloud instead
+    use_attitude: true
+    stability_gate: true
+    fit_jump_z: 0.004
+    att_pitch_offset_deg: 0.0
+    att_roll_offset_deg: 0.0
+    fit_jump_deg: 1.0
+    unstable_hold: 0.6
+    h_unstable: 0.025
